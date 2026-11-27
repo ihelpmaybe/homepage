@@ -1,0 +1,312 @@
+/* 3flo-style intro: words + red bar + brand → red → vacuum */
+.splash {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  pointer-events: all;
+  overflow: hidden;
+  color: #fff;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+html.intro-done .splash {
+  pointer-events: none;
+}
+
+html.intro-done .splash-skip {
+  display: none;
+}
+
+.splash-skip {
+  position: absolute;
+  right: max(1.25rem, env(safe-area-inset-right));
+  bottom: max(1.25rem, env(safe-area-inset-bottom));
+  z-index: 5;
+  margin: 0;
+  padding: 0.55rem 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(0, 0, 0, 0.45);
+  color: #fff;
+  font: inherit;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.splash-skip:hover,
+.splash-skip:focus-visible {
+  border-color: var(--red);
+  color: var(--red);
+  outline: none;
+}
+
+.splash-black {
+  position: absolute;
+  inset: 0;
+  background: #000;
+}
+
+.splash-boom {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 58%, #ff2bd6 0%, #e619e6 35%, #8000ff 70%, #1a0030 100%);
+  opacity: 0;
+  transform: scale(0.2);
+  transform-origin: center 58%;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.splash-flash {
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  mix-blend-mode: screen;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.splash-stage {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.splash-word-slot {
+  position: relative;
+  height: min(22rem, 52vh);
+  width: min(40rem, 92vw);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.splash-word {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  padding: 0 1.25rem;
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+.splash-word-inner {
+  display: inline;
+  font-family: var(--font-brand);
+  font-weight: 700;
+  font-style: italic;
+  font-size: clamp(1.55rem, 5vw, 2.65rem);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  text-align: center;
+  text-transform: none;
+  white-space: normal;
+  text-wrap: balance;
+}
+
+.splash-word[data-kind="brand"] .splash-word-inner {
+  font-weight: 900;
+  font-style: italic;
+  font-size: clamp(1.9rem, 6vw, 3.75rem);
+  letter-spacing: -0.04em;
+  text-transform: none;
+  overflow-wrap: anywhere;
+  line-height: 0.95;
+}
+
+.splash-accent {
+  color: var(--red);
+}
+
+.splash-logo {
+  max-height: 7.5rem;
+  width: auto;
+  object-fit: contain;
+  opacity: 0;
+  will-change: filter, transform, opacity;
+  filter: drop-shadow(0 0 24px rgba(230, 25, 230, 0.25));
+}
+
+@media (min-width: 768px) {
+  .splash-logo {
+    max-height: 10rem;
+  }
+}
+
+.splash-bar-wrap {
+  position: relative;
+  margin-top: 4rem;
+  width: 100%;
+  height: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.splash-bar-wrap.splash-beating {
+  height: 3.25rem;
+}
+
+.splash-ecg {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 3;
+  width: min(50vw, 32rem);
+  height: 3.25rem;
+  margin-left: calc(min(50vw, 32rem) / -2);
+  margin-top: -1.625rem;
+  overflow: visible;
+  pointer-events: none;
+  opacity: 0;
+}
+
+.splash-bar-wrap.splash-beating .splash-ecg {
+  opacity: 1;
+}
+
+.splash-ecg-flat,
+.splash-ecg-live {
+  fill: none;
+  stroke-width: 2.35;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.splash-ecg-flat {
+  stroke: #e619e6;
+  filter:
+    drop-shadow(0 0 3px #ff2bd6)
+    drop-shadow(0 0 8px rgba(230, 25, 230, 0.45));
+}
+
+.splash-ecg-live {
+  stroke: #00eaff;
+  filter:
+    drop-shadow(0 0 4px #00eaff)
+    drop-shadow(0 0 10px #e619e6)
+    drop-shadow(0 0 16px rgba(0, 234, 255, 0.55));
+}
+
+.splash-bar-wrap.splash-revived .splash-ecg-live {
+  stroke: #fff;
+}
+
+.splash-ecg-tip {
+  fill: #fff;
+  stroke: #00eaff;
+  stroke-width: 1.25;
+  filter:
+    drop-shadow(0 0 6px #fff)
+    drop-shadow(0 0 14px #00eaff)
+    drop-shadow(0 0 22px #e619e6);
+  opacity: 0;
+}
+
+.splash-drop {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 2;
+  width: 14px;
+  height: 18px;
+  margin-left: -7px;
+  margin-top: -16px; /* tip meets the bar line */
+  opacity: 0;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+.splash-drop-shape {
+  width: 11px;
+  height: 11px;
+  margin: 3px auto 0;
+  background:
+    radial-gradient(circle at 35% 30%, #00eaff 0%, #e619e6 55%, #8000ff 100%);
+  border-radius: 0 50% 50% 50%;
+  transform: rotate(-45deg);
+  box-shadow:
+    0 0 8px rgba(230, 25, 230, 0.85),
+    0 0 22px rgba(230, 25, 230, 0.45);
+}
+
+.splash-bar {
+  position: relative;
+  z-index: 1;
+  height: 2px;
+  width: 0;
+  background: #e619e6;
+  opacity: 0;
+  overflow: visible;
+  transform: scaleX(0);
+  transform-origin: center center;
+  will-change: transform, opacity;
+  box-shadow: 0 0 8px rgba(230, 25, 230, 0.65);
+  border-radius: 1px;
+}
+
+/* Anchored to the bar ends */
+.splash-laser {
+  position: absolute;
+  top: 50%;
+  height: 2px;
+  width: min(50vw, 28rem);
+  margin-top: -1px;
+  opacity: 0;
+  pointer-events: none;
+  box-shadow:
+    0 0 6px #fff,
+    0 0 14px #ff2bd6,
+    0 0 28px #e619e6;
+  will-change: transform, opacity;
+}
+
+.splash-laser-l {
+  right: 100%;
+  transform-origin: right center;
+  background: linear-gradient(
+    to left,
+    #e619e6 0%,
+    #00eaff 25%,
+    #fff 55%,
+    transparent 100%
+  );
+}
+
+.splash-laser-r {
+  left: 100%;
+  transform-origin: left center;
+  background: linear-gradient(
+    to right,
+    #e619e6 0%,
+    #00eaff 25%,
+    #fff 55%,
+    transparent 100%
+  );
+}
+
+.splash-zapping .splash-bar {
+  height: 2px;
+  background: #fff;
+  box-shadow:
+    0 0 10px #fff,
+    0 0 28px #ff2bd6,
+    0 0 48px #e619e6;
+}

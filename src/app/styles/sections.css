@@ -1,0 +1,272 @@
+.section {
+  min-height: auto;
+  display: flex;
+  align-items: center;
+  padding: 3.5rem clamp(1.25rem, 4vw, 3rem);
+  background: linear-gradient(
+    180deg,
+    rgba(5, 5, 5, 0.82) 0%,
+    rgba(5, 5, 5, 0.92) 100%
+  );
+}
+
+.section-inner {
+  max-width: 52rem;
+  width: 100%;
+}
+
+.section-tribe,
+.section-articles,
+.section-contact,
+.section-support,
+.section-mark {
+  padding-top: 2.25rem;
+  padding-bottom: 2.25rem;
+}
+
+.section-tribe {
+  padding-top: 1.25rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--red);
+}
+
+.section h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 750;
+  font-size: clamp(2.2rem, 6vw, 4rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.lede {
+  margin: 1.1rem 0 0;
+  max-width: 34rem;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.55;
+}
+
+#about .lede {
+  color: #fff;
+}
+
+.service-list {
+  list-style: none;
+  margin: 2.5rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0;
+  border-top: 1px solid var(--line);
+}
+
+.service-list li {
+  padding: 1.35rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.service-list h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+}
+
+.service-list p {
+  margin: 0.45rem 0 0;
+  color: var(--muted);
+  max-width: 32rem;
+}
+
+.work-list {
+  list-style: none;
+  margin: 2.5rem 0 0;
+  padding: 0;
+}
+
+.work-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.work-list li:first-child {
+  border-top: 1px solid var(--line);
+}
+
+.work-name {
+  font-family: var(--font-display);
+  font-size: clamp(1.4rem, 3.5vw, 2rem);
+}
+
+.work-tag {
+  color: var(--muted);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.article-list {
+  list-style: none;
+  margin: 2.25rem 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.article-list li {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  gap: 0.85rem;
+  align-items: start;
+  padding: 0.35rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.article-num {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  color: var(--red);
+  padding-top: 1.05rem;
+}
+
+.article-body {
+  min-width: 0;
+}
+
+.article-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  margin: 0;
+  padding: 0.95rem 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.article-toggle h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 3vw, 1.65rem);
+  letter-spacing: -0.02em;
+  font-weight: 700;
+}
+
+.article-chevron {
+  flex-shrink: 0;
+  width: 1.5rem;
+  text-align: center;
+  font-size: 1.25rem;
+  line-height: 1;
+  color: var(--red);
+}
+
+.article-panel {
+  padding: 0 0 1.15rem;
+}
+
+.article-panel[hidden] {
+  display: none;
+}
+
+.article-panel p {
+  margin: 0;
+  max-width: 40rem;
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.55;
+  white-space: pre-wrap;
+}
+
+.article-panel p + p {
+  margin-top: 0.85rem;
+}
+
+.principle-list {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.principle-list li {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 4vw, 2.6rem);
+  letter-spacing: -0.02em;
+  color: var(--fg);
+}
+
+.principle-list li::before {
+  content: "— ";
+  color: var(--red);
+}
+
+.contact-note {
+  margin: 1.15rem 0 0;
+  max-width: 28rem;
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.contact-note strong {
+  color: var(--red);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.section-contact .btn {
+  margin-top: 1.75rem;
+}
+
+/* Solid plate so the fixed 3D mark doesn’t show cut off under the footer line */
+.section-contact {
+  position: relative;
+  z-index: 1;
+  background: #050505;
+  padding-bottom: 3.25rem;
+}
+
+.site-footer {
+  position: relative;
+  z-index: 1;
+  background: #050505;
+}
+
+.page-policy {
+  padding-top: 7rem;
+  min-height: auto;
+}
+
+.page-fallback {
+  min-height: 100vh;
+  padding-top: 7rem;
+}
+
+.page-fallback-actions {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.inline-code {
+  font-size: 0.85em;
+  color: var(--red);
+}
+

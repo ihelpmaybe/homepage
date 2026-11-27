@@ -1,0 +1,225 @@
+.policy-focus {
+  margin: 1.25rem 0 0;
+  max-width: 40rem;
+}
+
+.policy-focus-lead {
+  margin: 0;
+  font-size: clamp(1.05rem, 2.4vw, 1.25rem);
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.policy-focus-list {
+  list-style: none;
+  margin: 0.85rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.policy-focus-list li {
+  margin: 0;
+  padding: 0;
+  font-size: clamp(1.05rem, 2.4vw, 1.2rem);
+  line-height: 1.4;
+}
+
+.policy-focus-value {
+  color: var(--fg);
+  border-bottom: 1px solid var(--red);
+}
+
+.policy-list {
+  list-style: none;
+  margin: 2.5rem 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+  counter-reset: none;
+}
+
+.policy-list li {
+  display: grid;
+  grid-template-columns: 2.5rem 1fr;
+  gap: 0.85rem;
+  align-items: baseline;
+  padding: 0.95rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.policy-num {
+  font-family: var(--font-display);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  color: var(--red);
+}
+
+.policy-text {
+  color: var(--muted);
+  font-size: 0.98rem;
+  line-height: 1.45;
+}
+
+.donate-date {
+  margin: 0.85rem 0 0;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.donate-help {
+  margin: 0.85rem 0 0;
+  max-width: 34rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.donate-help a {
+  color: var(--fg);
+  border-bottom: 1px solid var(--red);
+}
+
+.donate-help a:hover {
+  color: var(--red);
+}
+
+.about-crypto-body {
+  margin-top: 1.75rem;
+  max-width: 38rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.about-crypto-body p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.about-crypto-body a {
+  color: var(--fg);
+  border-bottom: 1px solid var(--red);
+}
+
+.about-crypto-body a:hover {
+  color: var(--red);
+}
+
+.about-crypto-back {
+  margin: 2.5rem 0 0;
+}
+
+.about-crypto-back a {
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+}
+
+.about-crypto-back a:hover {
+  color: var(--fg);
+  border-color: var(--red);
+}
+
+.donate-list {
+  list-style: none;
+  margin: 2.25rem 0 0;
+  padding: 0;
+  border-top: 1px solid var(--line);
+}
+
+.donate-list li {
+  padding: 1.15rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.donate-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.45rem;
+}
+
+.donate-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+  min-width: 0;
+}
+
+.donate-logo {
+  width: 1.75rem;
+  height: 1.75rem;
+  flex-shrink: 0;
+  object-fit: contain;
+  background: transparent;
+  display: block;
+}
+
+.donate-name {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: 0.02em;
+}
+
+.donate-copy {
+  appearance: none;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--fg);
+  font: inherit;
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  min-height: 2rem;
+  padding: 0 0.75rem;
+  cursor: pointer;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.donate-copy:hover {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.donate-copy.is-fail {
+  border-color: var(--red);
+  color: var(--red);
+}
+
+.donate-address {
+  display: block;
+  margin-top: 0.35rem;
+  font-family: ui-monospace, "Cascadia Mono", "Segoe UI Mono", Menlo, Consolas,
+    monospace;
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.65;
+  letter-spacing: 0.04em;
+  color: #fff;
+  word-break: break-all;
+  cursor: text;
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.donate-address::selection,
+.donate-address *::selection {
+  background: rgba(230, 25, 230, 0.45);
+  color: #fff;
+}
+
+.donate-addr-mid {
+  color: #fff;
+}
+
+.donate-addr-edge {
+  color: #f0d060;
+  font-weight: 700;
+}

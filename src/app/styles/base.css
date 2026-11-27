@@ -1,0 +1,167 @@
+:root {
+  --bg: #050505;
+  --bg-soft: #0e0e0e;
+  --fg: #f4f1ee;
+  --muted: #9a9490;
+
+  /* PulseChain palette */
+  --pls-red: #ff0000;
+  --pls-magenta: #e619e6;
+  --pls-violet: #8000ff;
+  --pls-blue: #0080ff;
+  --pls-cyan: #00eaff;
+  --brand-orange: #ff6a00;
+
+  /* Semantic accents (swap with html.mark-hex) */
+  --red: var(--pls-magenta);
+  --red-deep: var(--pls-violet);
+  --accent: var(--pls-magenta);
+  --accent-deep: var(--pls-violet);
+  --accent-hot: var(--pls-cyan);
+  --accent-mid: var(--pls-blue);
+  --accent-soft: #ff2bd6;
+
+  --glow-hot: rgba(0, 234, 255, 0.65);
+  --glow-hot-mid: rgba(0, 234, 255, 0.35);
+  --glow-hot-soft: rgba(0, 234, 255, 0.28);
+  --glow-hot-faint: rgba(0, 234, 255, 0.08);
+  --glow-deep: rgba(128, 0, 255, 0.45);
+  --glow-deep-mid: rgba(128, 0, 255, 0.28);
+  --glow-deep-wash: rgba(128, 0, 255, 0.18);
+  --glow-accent-wash: rgba(230, 25, 230, 0.2);
+
+  --pls-gradient: linear-gradient(
+    30deg,
+    var(--pls-red) 0%,
+    var(--pls-magenta) 25%,
+    var(--pls-violet) 50%,
+    var(--pls-blue) 75%,
+    var(--pls-cyan) 100%
+  );
+  /* Official HEX.COM main gradient (hex.com/downloads) */
+  --hex-gradient: linear-gradient(
+    30deg,
+    #ffdb01 0%,
+    #ff851f 30%,
+    #ff3d3d 52%,
+    #ff0f6f 70%,
+    #ff00ff 100%
+  );
+  --btn-fill-grad: linear-gradient(
+    180deg,
+    var(--accent-soft) 0%,
+    var(--accent) 45%,
+    var(--accent-deep) 100%
+  );
+  --live-grad: linear-gradient(
+    135deg,
+    var(--accent-hot) 0%,
+    var(--accent-mid) 100%
+  );
+
+  --line: rgba(244, 241, 238, 0.14);
+  --font-brand: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica,
+    Arial, sans-serif;
+  --font-display: var(--font-poppins), var(--font-brand);
+  --font-body: var(--font-poppins), var(--font-brand);
+}
+
+/* HEX.COM theme — same tokens, warm neon palette */
+html.mark-hex {
+  --pls-red: #ff3d3d;
+  --pls-magenta: #ff00ff;
+  --pls-violet: #ff0f6f;
+  --pls-blue: #ff851f;
+  --pls-cyan: #ffdb01;
+
+  --red: #ff0f6f;
+  --red-deep: #ff3d3d;
+  --accent: #ff0f6f;
+  --accent-deep: #ff3d3d;
+  --accent-hot: #ffdb01;
+  --accent-mid: #ff851f;
+  --accent-soft: #ff00ff;
+
+  --glow-hot: rgba(255, 219, 1, 0.65);
+  --glow-hot-mid: rgba(255, 219, 1, 0.35);
+  --glow-hot-soft: rgba(255, 133, 31, 0.3);
+  --glow-hot-faint: rgba(255, 219, 1, 0.1);
+  --glow-deep: rgba(255, 15, 111, 0.5);
+  --glow-deep-mid: rgba(255, 0, 255, 0.3);
+  --glow-deep-wash: rgba(255, 15, 111, 0.2);
+  --glow-accent-wash: rgba(255, 0, 255, 0.18);
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --font-sans: var(--font-body);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--bg);
+  scroll-padding-top: 5.5rem;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+body {
+  margin: 0;
+  min-height: 100%;
+  background:
+    radial-gradient(
+      ellipse 80% 55% at 70% 20%,
+      var(--glow-accent-wash),
+      transparent 55%
+    ),
+    radial-gradient(
+      ellipse 60% 40% at 15% 80%,
+      var(--glow-hot-faint),
+      transparent 50%
+    ),
+    var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+::selection,
+::-moz-selection {
+  background: transparent;
+  color: inherit;
+}
+
+input,
+textarea,
+[contenteditable="true"] {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.scene-canvas {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 1;
+}

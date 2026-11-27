@@ -60,10 +60,10 @@
   );
 
   --line: rgba(244, 241, 238, 0.14);
-  --font-brand: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Helvetica,
-    Arial, sans-serif;
-  --font-display: var(--font-poppins), var(--font-brand);
-  --font-body: var(--font-poppins), var(--font-brand);
+  /* Brand wordmark must use the loaded face — system italic looks cheap on mobile */
+  --font-brand: var(--font-poppins), "Avenir Next", "Segoe UI", sans-serif;
+  --font-display: var(--font-poppins), "Avenir Next", "Segoe UI", sans-serif;
+  --font-body: var(--font-poppins), "Avenir Next", "Segoe UI", sans-serif;
 }
 
 /* HEX.COM theme — same tokens, warm neon palette */

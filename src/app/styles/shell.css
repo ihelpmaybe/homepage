@@ -107,14 +107,13 @@ html.intro-instant .site-shell {
   align-items: center;
   gap: 0.65rem;
   font-family: var(--font-brand);
-  font-weight: 800;
+  font-weight: 900;
   font-style: italic;
-  letter-spacing: -0.035em;
+  letter-spacing: -0.04em;
   text-transform: none;
   font-size: 1.75rem;
   white-space: nowrap;
   text-decoration: none;
-  font-synthesis: none;
 }
 
 .nav-brand span {

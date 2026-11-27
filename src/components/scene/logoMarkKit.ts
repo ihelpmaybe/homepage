@@ -13,6 +13,8 @@ export function makeLogoFaceMat(map: THREE.Texture, alphaTest = 0) {
     depthTest: true,
     side: THREE.DoubleSide,
     toneMapped: false,
+    // Scene fog would wash the brand face gray on phones — keep lids punchy
+    fog: false,
   });
 }
 
@@ -26,6 +28,7 @@ export function makeLogoRimMat(color = "#2a1845") {
     opacity: 1,
     depthWrite: true,
     side: THREE.DoubleSide,
+    fog: false,
   });
 }
 

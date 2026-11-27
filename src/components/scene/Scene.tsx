@@ -93,12 +93,13 @@ export function Scene() {
         shadows={!low}
         frameloop={live ? "always" : "never"}
         camera={{ position: [0, 0.15, 5.2], fov: 40 }}
-        dpr={low ? [1, 1.25] : [1, 2]}
+        // Don't crush mobile pixel ratio — that made the mark look muddy/faded
+        dpr={[1, 2]}
         gl={{
-          antialias: !low,
+          antialias: true,
           alpha: true,
-          powerPreference: low ? "low-power" : "high-performance",
-          toneMappingExposure: 1.2,
+          powerPreference: "high-performance",
+          toneMappingExposure: 1.25,
         }}
       >
         <color attach="background" args={["#050505"]} />

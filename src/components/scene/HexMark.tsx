@@ -51,6 +51,7 @@ function hexGradientMap(): THREE.CanvasTexture {
   map.generateMipmaps = false;
   map.minFilter = THREE.LinearFilter;
   map.magFilter = THREE.LinearFilter;
+  // Keep gradient lids as bright as the SVG stops (no dimming path)
   map.wrapS = THREE.ClampToEdgeWrapping;
   map.wrapT = THREE.ClampToEdgeWrapping;
   map.needsUpdate = true;

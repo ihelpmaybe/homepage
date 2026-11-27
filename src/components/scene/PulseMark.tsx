@@ -55,13 +55,14 @@ export function PulseMark({ tier = "high" }: { tier?: PerfTier }) {
     }
     if (!shapes.length) return new THREE.BoxGeometry(0.1, 0.1, 0.1);
 
+    // Same bevel on mobile — thinner bevels read duller/flatter in the brand face
     const geo = new THREE.ExtrudeGeometry(shapes, {
       depth: DEPTH,
       bevelEnabled: true,
-      bevelThickness: low ? 3 : 4.5,
-      bevelSize: low ? 2.5 : 3.5,
-      bevelSegments: low ? 2 : 4,
-      curveSegments: low ? 8 : 16,
+      bevelThickness: 4.5,
+      bevelSize: 3.5,
+      bevelSegments: low ? 3 : 4,
+      curveSegments: low ? 12 : 16,
     });
 
     return finishExtrude(geo, SCALE, true, TEX);

@@ -113,12 +113,13 @@
   .hero-brand-stage {
     padding-top: 5.5rem;
     padding-bottom: max(1.25rem, env(safe-area-inset-bottom));
-    background: linear-gradient(
-      to top,
-      rgba(5, 5, 5, 0.94) 0%,
-      rgba(5, 5, 5, 0.45) 48%,
-      rgba(5, 5, 5, 0.15) 100%
-    );
+    /* No full-stage wash — it dulled the floating mark vs desktop */
+    background: transparent;
+  }
+
+  /* Keep wordmark readable without dimming the whole 3D mark */
+  .hero-brand-stage .hero-brand {
+    text-shadow: 0 2px 28px rgba(0, 0, 0, 0.55);
   }
 
   .hero-more {

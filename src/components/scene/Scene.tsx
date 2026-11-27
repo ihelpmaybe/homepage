@@ -15,30 +15,37 @@ import {
 import { bindLogoTopSpin } from "./logoTopSpin";
 
 function Lights({ low }: { low: boolean }) {
+  // Keep rim lights on low — without them extruded sides read flat on phones.
   return (
     <>
-      <ambientLight intensity={low ? 0.28 : 0.15} />
+      <ambientLight intensity={low ? 0.16 : 0.15} />
       <directionalLight
         position={[4, 8, 5]}
-        intensity={low ? 1.8 : 2.6}
+        intensity={low ? 2.2 : 2.6}
         castShadow={!low}
         shadow-mapSize={low ? [512, 512] : [1024, 1024]}
       />
-      <pointLight position={[2.5, 2.2, 3.5]} intensity={1.8} color="#ffffff" />
-      {!low ? (
-        <>
-          <pointLight
-            position={[-2.2, 1.5, 2.8]}
-            intensity={0.7}
-            color="#c77dff"
-          />
-          <directionalLight
-            position={[-4, 2, -1]}
-            intensity={0.55}
-            color="#e619e6"
-          />
-        </>
-      ) : null}
+      <pointLight
+        position={[2.5, 2.2, 3.5]}
+        intensity={low ? 2.0 : 1.8}
+        color="#ffffff"
+      />
+      <pointLight
+        position={[-2.2, 1.5, 2.8]}
+        intensity={low ? 0.95 : 0.7}
+        color="#c77dff"
+      />
+      <directionalLight
+        position={[-4, 2, -1]}
+        intensity={low ? 0.75 : 0.55}
+        color="#e619e6"
+      />
+      {/* Fill the far rim so spin doesn’t go dead-flat mid-turn on mobile */}
+      <pointLight
+        position={[0.2, -0.4, -2.4]}
+        intensity={low ? 0.85 : 0.45}
+        color="#ffffff"
+      />
     </>
   );
 }
@@ -104,17 +111,19 @@ export function Scene() {
           ) : (
             <PulseMark tier={tier} />
           )}
+          {/* Env reflections make metal rims read — keep on mobile; skip only shadows */}
+          <Environment
+            preset="studio"
+            environmentIntensity={low ? 1.35 : 1.45}
+          />
           {!low ? (
-            <>
-              <ContactShadows
-                position={[0, -1.75, 0]}
-                opacity={0.55}
-                scale={14}
-                blur={2.8}
-                far={5}
-              />
-              <Environment preset="studio" environmentIntensity={1.45} />
-            </>
+            <ContactShadows
+              position={[0, -1.75, 0]}
+              opacity={0.55}
+              scale={14}
+              blur={2.8}
+              far={5}
+            />
           ) : null}
         </Suspense>
       </Canvas>

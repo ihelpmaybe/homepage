@@ -19,9 +19,9 @@ export function makeLogoFaceMat(map: THREE.Texture, alphaTest = 0) {
 export function makeLogoRimMat(color = "#2a1845") {
   return new THREE.MeshStandardMaterial({
     color: new THREE.Color(color),
-    metalness: 0.55,
-    roughness: 0.28,
-    envMapIntensity: 1.1,
+    metalness: 0.62,
+    roughness: 0.24,
+    envMapIntensity: 1.35,
     transparent: false,
     opacity: 1,
     depthWrite: true,

@@ -108,18 +108,27 @@ export function PulseMark({ tier = "high" }: { tier?: PerfTier }) {
       />
       <pointLight
         position={[0.5, 0.9, 2.2]}
-        intensity={low ? 0.7 : 1.05}
+        intensity={low ? 1.25 : 1.05}
         color="#ffffff"
         distance={7}
         decay={2}
       />
       <pointLight
         position={[-0.8, 0.2, 1.6]}
-        intensity={low ? 0.35 : 0.55}
+        intensity={low ? 0.75 : 0.55}
         color="#c77dff"
         distance={5}
         decay={2}
       />
+      {low ? (
+        <pointLight
+          position={[1.1, -0.3, -1.2]}
+          intensity={0.7}
+          color="#ffffff"
+          distance={6}
+          decay={2}
+        />
+      ) : null}
     </group>
   );
 }

@@ -4,11 +4,12 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build --webpack",
     "start": "next start",
     "lint": "eslint",
     "test": "node --test scripts/test-hash-from-href.mjs",
     "pack:telegram": "node scripts/pack-telegram.mjs",
+    "deploy:pages": "node scripts/deploy-github-pages.mjs",
     "audit:grep": "node scripts/audit-grep.mjs",
     "audit:wallets": "node scripts/audit-wallets.mjs",
     "audit:site": "node scripts/audit-grep.mjs && node scripts/audit-wallets.mjs && npm run test && npm run build"

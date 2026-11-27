@@ -17,6 +17,7 @@ import {
   hydrateMark,
   subscribeMark,
   toggleMark,
+  type MarkId,
 } from "@/lib/mark-state";
 import { scrollToId } from "@/lib/scroll-to";
 
@@ -76,7 +77,11 @@ function bindNavDock(ul: HTMLUListElement) {
 
 export function Nav() {
   const [open, setOpen] = useState(false);
-  const mark = useSyncExternalStore(subscribeMark, getMark, () => "brand");
+  const mark = useSyncExternalStore(
+    subscribeMark,
+    getMark,
+    (): MarkId => "brand",
+  );
   const pathname = usePathname();
   const onHome = pathname === "/";
   const linksRef = useRef<HTMLUListElement>(null);
@@ -195,12 +200,8 @@ export function Nav() {
       >
         <ul ref={linksRef} className="nav-links">
           {links.map((link) => (
-            <li key={"path" in link ? link.path : link.hash}>
-              {"path" in link ? (
-                <Link href={link.path} onClick={close}>
-                  {link.label}
-                </Link>
-              ) : onHome ? (
+            <li key={link.hash}>
+              {onHome ? (
                 <a
                   href={`#${link.hash}`}
                   onClick={(e) => onHomeHashClick(e, link.hash)}

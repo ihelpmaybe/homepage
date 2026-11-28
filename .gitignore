@@ -26,6 +26,10 @@
 blutstamm-site-*.zip
 ihelpmaybe-site-*.zip
 
+# donate.json Ed25519 signing key (NEVER commit)
+.donate-signing-key.pkcs8
+.donate-signing-key*
+
 # debug
 npm-debug.log*
 yarn-debug.log*

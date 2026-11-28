@@ -2,9 +2,9 @@
  * Donation destinations — edit carefully; a wrong paste sends money to the wrong wallet.
  *
  * Runtime source of truth for all apps:
- *   https://ihelpmaybe.github.io/donate.json  (from public/donate.json)
- * This module is the **fallback** if that file cannot be fetched.
- * Keep FOOTER_DONATION.address in lockstep with public/donate.json.
+ *   https://ihelpmaybe.github.io/donate.json  (signed Ed25519; apps verify pubkey)
+ * This module is the **fallback** if fetch/verify fails.
+ * Keep FOOTER_DONATION.address in lockstep with public/donate.json; re-sign after edits.
  *
  * Print for review: `npm run audit:wallets`
  */

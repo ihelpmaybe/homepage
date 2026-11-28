@@ -12,7 +12,9 @@
     "deploy:pages": "node scripts/deploy-github-pages.mjs",
     "audit:grep": "node scripts/audit-grep.mjs",
     "audit:wallets": "node scripts/audit-wallets.mjs",
-    "audit:site": "node scripts/audit-grep.mjs && node scripts/audit-wallets.mjs && npm run test && npm run build"
+    "audit:site": "node scripts/audit-grep.mjs && node scripts/audit-wallets.mjs && npm run test && npm run build",
+    "donate:keygen": "node scripts/donate-keygen.mjs",
+    "donate:sign": "node scripts/donate-sign.mjs"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

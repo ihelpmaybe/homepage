@@ -1,8 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { UNBLOCK_FORM } from "@/data/campaign";
 import { FOOTER_DONATION } from "@/data/wallets";
+import { resolveDonate } from "@/lib/resolveDonate";
 
 function shortAddr(addr: string) {
   return `${addr.slice(0, 6)}…${addr.slice(-4)}`;
@@ -10,10 +11,24 @@ function shortAddr(addr: string) {
 
 export function SiteFooter() {
   const [copied, setCopied] = useState(false);
+  const [donate, setDonate] = useState<{ label: string; address: string }>({
+    label: FOOTER_DONATION.label,
+    address: FOOTER_DONATION.address,
+  });
+
+  useEffect(() => {
+    let cancelled = false;
+    void resolveDonate(FOOTER_DONATION).then((next) => {
+      if (!cancelled) setDonate({ label: next.label, address: next.address });
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
 
   const copy = async () => {
     try {
-      await navigator.clipboard.writeText(FOOTER_DONATION.address);
+      await navigator.clipboard.writeText(donate.address);
       setCopied(true);
       window.setTimeout(() => setCopied(false), 1600);
     } catch {
@@ -36,14 +51,9 @@ export function SiteFooter() {
       </div>
       <div className="site-footer-aside">
         <div className="site-footer-donate">
-          <span className="site-footer-donate-label">
-            {FOOTER_DONATION.label}
-          </span>
-          <code
-            className="site-footer-donate-addr"
-            title={FOOTER_DONATION.address}
-          >
-            {shortAddr(FOOTER_DONATION.address)}
+          <span className="site-footer-donate-label">{donate.label}</span>
+          <code className="site-footer-donate-addr" title={donate.address}>
+            {shortAddr(donate.address)}
           </code>
           <button
             type="button"

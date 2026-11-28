@@ -21,7 +21,7 @@ function assertPulseAddress(address: string, name: string) {
  */
 export const FOOTER_DONATION = {
   label: "Donate (PLS / PulseChain)",
-  address: "0xd3396CE4782A04204b37d6cE1D8C0EF4B9390557",
+  address: "0x64fB4919D9336a059cbD5F4428E319d0F232F64d",
 } as const;
 
 assertPulseAddress(FOOTER_DONATION.address, "Footer donation");

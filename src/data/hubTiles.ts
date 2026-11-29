@@ -185,6 +185,24 @@ export const cloneTiles: HubTile[] = [
       { kind: "github", label: "GitHub", href: `${GITHUB}/pulse-hex-daily` },
     ],
   },
+  {
+    id: "thebestchart-archive",
+    name: "From the bottom",
+    desc: "Live HEX / Pulse from-the-bottom chart — public market data, no tracking",
+    href: abs("/thebestchart-archive/"),
+    credit: {
+      label: "Inspired by thebestchart.com (gone)",
+      href: "https://web.archive.org/web/*/https://thebestchart.com/",
+    },
+    links: [
+      { kind: "live", label: "Live", href: abs("/thebestchart-archive/") },
+      {
+        kind: "github",
+        label: "GitHub",
+        href: `${GITHUB}/thebestchart-archive`,
+      },
+    ],
+  },
 ];
 
 /** Parked — not shown on the hub until ready. */

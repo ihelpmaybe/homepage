@@ -31,6 +31,7 @@ const KEEP_DIRS = new Set([
   "pulse-hexmob",
   "pulse-portfolio",
   "pulsetext",
+  "thebestchart-archive",
   "tip-wallet",
 ]);
 

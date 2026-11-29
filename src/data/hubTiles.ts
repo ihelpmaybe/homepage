@@ -203,6 +203,20 @@ export const cloneTiles: HubTile[] = [
       },
     ],
   },
+  {
+    id: "hex-tv-guide",
+    name: "HEX TV Guide",
+    desc: "Community livestream board — starts empty, add the channels you want",
+    href: abs("/hex-tv-guide/"),
+    credit: {
+      label: "Inspired by HEXstreamers (gone)",
+      href: "https://github.com/togosh/hexstreamers",
+    },
+    links: [
+      { kind: "live", label: "Live", href: abs("/hex-tv-guide/") },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/hex-tv-guide` },
+    ],
+  },
 ];
 
 /** Parked — not shown on the hub until ready. */

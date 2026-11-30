@@ -44,17 +44,6 @@ export const workTiles: HubTile[] = [
     ],
   },
   {
-    id: "pulse-portfolio",
-    name: "Pulse Portfolio",
-    desc: "Multi-wallet HEX/PLS watchlist + stakes — run on your PC",
-    href: abs("/pulse-portfolio/"),
-    icon: "/hub-icons/pulse-portfolio.svg",
-    links: [
-      { kind: "live", label: "Live", href: abs("/pulse-portfolio/") },
-      { kind: "github", label: "GitHub", href: `${GITHUB}/pulse-portfolio` },
-    ],
-  },
-  {
     id: "pulse-heartbeat",
     name: "Pulse Heartbeat",
     desc: "Check if PulseChain is actually down — or just a bad RPC",

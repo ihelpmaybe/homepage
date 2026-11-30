@@ -1,0 +1,182 @@
+/* Now strip + questionnaires grid */
+
+.section-now {
+  padding-top: 2.5rem;
+  padding-bottom: 2rem;
+}
+
+.now-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(16rem, 1fr));
+  gap: 0.85rem;
+  margin-top: 1.25rem;
+}
+
+.now-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-height: 0;
+  padding: 1.15rem 1.2rem 1.1rem;
+  border-radius: 12px;
+  border: 1px solid var(--glow-deep);
+  background:
+    radial-gradient(
+      ellipse 90% 70% at 50% 0%,
+      var(--glow-deep-wash),
+      transparent 55%
+    ),
+    #0a0614;
+  color: #f2ecff;
+  text-decoration: none;
+  overflow: visible;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.now-card:hover,
+.now-card:focus-visible {
+  border-color: var(--glow-hot);
+  box-shadow:
+    0 14px 36px rgba(0, 0, 0, 0.42),
+    0 0 0 1px var(--glow-hot-soft);
+  outline: none;
+}
+
+.now-card--pulse {
+  animation: now-pulse 2.4s ease-in-out infinite;
+}
+
+@keyframes now-pulse {
+  0%,
+  100% {
+    box-shadow:
+      0 10px 28px rgba(0, 0, 0, 0.35),
+      0 0 0 0 transparent;
+  }
+  50% {
+    box-shadow:
+      0 12px 32px rgba(0, 0, 0, 0.4),
+      0 0 22px 2px var(--glow-hot-soft),
+      0 0 0 1px var(--glow-deep);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .now-card--pulse {
+    animation: none;
+  }
+}
+
+.now-card-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.now-card-desc {
+  flex: 0 1 auto;
+  font-size: 0.88rem;
+  line-height: 1.4;
+  color: rgba(242, 236, 255, 0.72);
+  overflow: visible;
+}
+
+.now-card-badge {
+  margin-top: 0.35rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.68rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--accent-hot) 75%, transparent);
+}
+
+/* Questionnaires page */
+
+.page-surveys .section-inner {
+  max-width: 72rem;
+}
+
+.page-surveys .eyebrow a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.survey-h3 {
+  margin: 2rem 0 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.survey-note {
+  margin: 0 0 1rem;
+  font-size: 0.92rem;
+  line-height: 1.4;
+  color: rgba(242, 236, 255, 0.65);
+}
+
+.survey-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14.5rem, 1fr));
+  gap: 0.75rem;
+}
+
+.survey-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  min-height: 7.5rem;
+  padding: 0.95rem 1rem 0.9rem;
+  border-radius: 12px;
+  border: 1px solid var(--glow-deep-mid);
+  background: #0a0614;
+  color: #f2ecff;
+  text-decoration: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.survey-card:hover,
+.survey-card:focus-visible {
+  border-color: var(--glow-hot);
+  box-shadow: 0 0 0 1px var(--glow-hot-soft);
+  outline: none;
+}
+
+.survey-rank {
+  align-self: flex-start;
+  min-width: 1.4rem;
+  padding: 0.1rem 0.4rem;
+  border-radius: 6px;
+  background: color-mix(in srgb, var(--accent-deep) 35%, #0a0614);
+  color: var(--accent-hot);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+.survey-name {
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.survey-desc {
+  flex: 1 1 auto;
+  font-size: 0.82rem;
+  line-height: 1.35;
+  color: rgba(242, 236, 255, 0.68);
+}
+
+.survey-badge {
+  margin-top: 0.25rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.64rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, var(--accent-hot) 65%, transparent);
+}

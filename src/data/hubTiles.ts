@@ -196,24 +196,6 @@ export const hiddenWorkTiles: HubTile[] = [
 
 export const otherTiles: HubTile[] = [
   {
-    id: "pulse-hex-stake-analyzer",
-    name: "HEX Stake Analyzer",
-    desc: "Paste wallets — read pHEX/eHEX stakes, HSI, and HTT",
-    href: abs("/pulse-hex-stake-analyzer/"),
-    credit: {
-      label: "Based on Hex Stake Analyzer",
-      href: "https://github.com/hexstakeanalyzer/Hex-Stake-Analyzer",
-    },
-    links: [
-      { kind: "live", label: "Live", href: abs("/pulse-hex-stake-analyzer/") },
-      {
-        kind: "github",
-        label: "GitHub",
-        href: `${GITHUB}/pulse-hex-stake-analyzer`,
-      },
-    ],
-  },
-  {
     id: "pulse-alerts",
     name: "Pulse alerts",
     desc: "Your own Telegram bot — ping on big PulseX / HEX swaps",

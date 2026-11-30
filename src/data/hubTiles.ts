@@ -46,11 +46,11 @@ export const workTiles: HubTile[] = [
   {
     id: "pulse-portfolio",
     name: "Pulse Portfolio",
-    desc: "Multi-wallet HEX/PLS watchlist + stakes — run on your PC",
+    desc: "Multi-wallet HEX/PLS watch — the desk runs on your PC. This page is a peek (no API on Pages).",
     href: abs("/pulse-portfolio/"),
     icon: "/hub-icons/pulse-portfolio.svg",
     links: [
-      { kind: "live", label: "Live", href: abs("/pulse-portfolio/") },
+      { kind: "peek", label: "Peek", href: abs("/pulse-portfolio/") },
       { kind: "github", label: "GitHub", href: `${GITHUB}/pulse-portfolio` },
     ],
   },
@@ -99,12 +99,40 @@ export const workTiles: HubTile[] = [
     ],
   },
   {
+    id: "pulse-emblem",
+    name: "Pulse Emblem",
+    desc: "Design a layered emblem and export the PNG. No wallet and no on-chain mint yet.",
+    href: abs("/pulse-emblem/"),
+    icon: "/hub-icons/pulse-emblem.png",
+    credit: {
+      label: "Template: Black Ops 2 Emblem Editor",
+      href: "https://github.com/505e06b2/Black-Ops-2-Emblem-Editor",
+    },
+    links: [
+      { kind: "live", label: "Live", href: abs("/pulse-emblem/") },
+    ],
+  },
+  {
+    id: "pulse-emblem",
+    name: "Pulse Emblem",
+    desc: "Design a layered emblem and export the PNG. No wallet and no on-chain mint yet.",
+    href: abs("/pulse-emblem/"),
+    icon: "/hub-icons/pulse-emblem.png",
+    credit: {
+      label: "Template: Black Ops 2 Emblem Editor",
+      href: "https://github.com/505e06b2/Black-Ops-2-Emblem-Editor",
+    },
+    links: [
+      { kind: "live", label: "Live", href: abs("/pulse-emblem/") },
+    ],
+  },
+  {
     id: "pulsetext",
     name: "PulseTEXT",
-    desc: "Tip on Pulse and send a spoken line to the live show",
+    desc: "Tip on Pulse and send a spoken line. Peek until config.js points at your tip relay — the repo ships that box empty.",
     href: abs("/pulsetext/"),
     links: [
-      { kind: "live", label: "Live", href: abs("/pulsetext/") },
+      { kind: "peek", label: "Peek", href: abs("/pulsetext/") },
       { kind: "github", label: "GitHub", href: `${GITHUB}/PulseTEXT-front` },
     ],
   },
@@ -215,6 +243,20 @@ export const cloneTiles: HubTile[] = [
     links: [
       { kind: "live", label: "Live", href: abs("/hex-tv-guide/") },
       { kind: "github", label: "GitHub", href: `${GITHUB}/hex-tv-guide` },
+    ],
+  },
+  {
+    id: "hex-channels",
+    name: "Hex Channels",
+    desc: "Crypto video channels as hexes. Our code. Saved public channel list.",
+    href: abs("/hex-channels/"),
+    links: [
+      { kind: "live", label: "Live", href: abs("/hex-channels/") },
+      {
+        kind: "github",
+        label: "GitHub",
+        href: "https://github.com/ihelpmaybe/ihelpmaybe.github.io/tree/main/hex-channels",
+      },
     ],
   },
 ];

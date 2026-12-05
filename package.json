@@ -2,7 +2,7 @@
   "name": "ihelpmaybe-hub",
   "version": "1.0.0",
   "private": true,
-  "description": "ihelpmaybe — public Pulse / HEX tools hub",
+  "description": "ihelpmaybe \u2014 public Pulse / HEX tools hub",
   "scripts": {
     "dev": "next dev",
     "build": "next build --webpack",
@@ -19,7 +19,7 @@
     "@react-three/fiber": "9.8.1",
     "gsap": "3.15.0",
     "lenis": "1.3.26",
-    "next": "16.3.8",
+    "next": "16.4.5",
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "three": "0.186.1"
@@ -34,5 +34,24 @@
     "eslint-config-next": "16.3.8",
     "tailwindcss": "4.3.3",
     "typescript": "5.9.3"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.2",
+    "ws": "8.23.1",
+    "tar": "8.1.3",
+    "source-map-js": "1.2.2",
+    "minimatch@11": "11.0.10",
+    "minimatch": "11.0.10",
+    "brace-expansion@1": "1.1.22",
+    "brace-expansion@2": "2.1.7",
+    "brace-expansion@5": "5.1.2",
+    "fast-uri": "3.1.9",
+    "follow-redirects": "1.16.3",
+    "undici@6": "6.29.2",
+    "undici@7": "7.30.1",
+    "glob@14": "14.0.7",
+    "zod@4": "4.6.7",
+    "@electron/asar": "4.3.4",
+    "sharp": "0.35.6"
   }
 }

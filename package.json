@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "ihelpmaybe \u2014 public Pulse / HEX tools hub",
+  "license": "MIT",
   "scripts": {
     "dev": "next dev",
     "build": "next build --webpack",

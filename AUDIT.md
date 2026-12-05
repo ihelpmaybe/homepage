@@ -2,6 +2,10 @@
 
 This site is meant to be **easy to verify**. No backend, no accounts, no analytics SDK, no hidden network calls from app code.
 
+## License
+
+MIT — see `LICENSE` in the repo root. GitHub should report SPDX `MIT` after that file is on the default branch.
+
 ## What this app is
 
 A static Next.js front end:

@@ -1,0 +1,5 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="From The Bottom">
+  <path d="M18 98 H110" stroke="#5a2030" stroke-width="6" stroke-linecap="round"/>
+  <path d="M24 90 L48 70 L68 78 L96 36 L110 44" fill="none" stroke="#c70024" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="96" cy="36" r="7" fill="#ff8fab"/>
+</svg>

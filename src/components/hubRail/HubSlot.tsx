@@ -43,7 +43,7 @@ export function HubSlot({ tile }: HubSlotProps) {
           <p className="hub-card-links">
             {tile.links.map((link) => (
               <a
-                key={`${tile.id}-${link.kind}`}
+                key={`${tile.id}-${link.kind}-${link.label}`}
                 className={`hub-opt hub-opt--${link.kind}`}
                 href={link.href}
                 rel="noopener"

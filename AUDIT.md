@@ -48,7 +48,7 @@ npm run audit:grep
 3. Run `npm run audit:wallets` — prints the same list for offline review.
 4. Compare printed addresses to the live Support section (hard refresh).
 
-Ethereum and PulseChain currently share one `0x` address on purpose (same EVM key on both chains). Confirm before changing.
+Footer tip jar is **PulseChain only** (`FOOTER_DONATION` in `wallets.ts`). Do not invent a second tip wallet for site chrome.
 
 ## Entry points (routes)
 
@@ -76,7 +76,7 @@ Developer footguns (intro, Lenis, CSP): **`DEV.md`**.
 
 ## Security headers
 
-`next.config.ts` sets CSP, `nosniff`, referrer policy, permissions policy. CSP allows Odysee frames and (for this stack) `'unsafe-inline'` / `'unsafe-eval'` for Next/GSAP/Three — see that file; do not “tighten” blindly without testing the intro and rails.
+`next.config.ts` sets CSP, `nosniff`, referrer policy, permissions policy. CSP allows Odysee frames and `'unsafe-inline'` for Next boot CSS/script — **not** `'unsafe-eval'`. Static `output: "export"` means those headers apply when the host serves them (e.g. `next start`); GitHub Pages may not emit the same HTTP headers — meta/docs should not claim eval. Do not tighten blindly without testing the intro and rails.
 
 ## What is *not* in this repo
 

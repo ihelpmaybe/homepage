@@ -156,13 +156,43 @@ export function Splash() {
         bloodState.phase = "boot";
       }
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  useEffect(() => {
+    if (gone) return;
+    const rootEl = root.current;
+    const skip = rootEl?.querySelector<HTMLButtonElement>(".splash-skip");
+    skip?.focus();
+    const onTab = (e: KeyboardEvent) => {
+      if (e.key !== "Tab" || !rootEl) return;
+      const nodes = [...rootEl.querySelectorAll<HTMLElement>(
+        'button:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])',
+      )];
+      if (!nodes.length) return;
+      const first = nodes[0];
+      const last = nodes[nodes.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
+    };
+    document.addEventListener("keydown", onTab, true);
+    return () => document.removeEventListener("keydown", onTab, true);
+  }, [gone]);
 
   if (gone) return null;
 
   return (
-    <div ref={root} className="splash" role="dialog" aria-label="Introduction">
+    <div
+      ref={root}
+      className="splash"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Introduction"
+    >
       <div className="splash-black" aria-hidden />
       <div ref={boomRef} className="splash-boom" aria-hidden />
       <div ref={flashRef} className="splash-flash" aria-hidden />

@@ -105,7 +105,7 @@ export function Hero() {
   return (
     <section ref={root} id="top" className="hero">
       <div className="hero-brand-stage">
-        <p className="hero-brand">ihelpmaybe</p>
+        <h1 className="hero-brand">ihelpmaybe</h1>
       </div>
 
       <div className="hero-more">

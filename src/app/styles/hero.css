@@ -119,6 +119,12 @@ html.mark-hex .hero-brand {
   background: var(--accent-soft);
 }
 
+.btn-primary:focus-visible,
+.btn-ghost:focus-visible {
+  outline: 2px solid #e619e6;
+  outline-offset: 3px;
+}
+
 .btn-ghost {
   border-color: var(--line);
   background: rgba(5, 5, 5, 0.35);

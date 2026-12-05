@@ -171,7 +171,7 @@ function applyScrollLayout(
   const spinZ = calm ? 0.35 : 1;
   const edgeBand = calm || pose === "mark" ? 0.08 : 0.14;
 
-  let rotZ =
+  const rotZ =
     t * (calm ? 0.018 : 0.06) +
     scroll * Math.PI * (calm ? 0.55 : 2.2) +
     spin.z * spinZ +

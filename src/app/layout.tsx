@@ -11,7 +11,7 @@ const poppins = Poppins({
 
 const title = "ihelpmaybe";
 const description =
-  "Public Pulse / HEX tools. Sovereignty, decentralization, and money backed by time.";
+  "Public Pulse / HEX tools. Sovereignty, decentralization, and money backed by time. Not financial advice. Not official PulseChain or HEX.";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://ihelpmaybe.github.io";
 
@@ -87,6 +87,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       suppressHydrationWarning
     >
       <head>
+        {/* Zero white flash before CSS */}
+        <style
+          dangerouslySetInnerHTML={{
+            __html: "html,body{background:#000;color:#fff;margin:0}",
+          }}
+        />
         {/* Before paint: subpages + reduced-motion skip the splash lock */}
         <script
           dangerouslySetInnerHTML={{

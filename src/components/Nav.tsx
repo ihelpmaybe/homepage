@@ -151,7 +151,8 @@ export function Nav() {
     toggleMark();
   };
 
-  const markMeta = MARKS[mark];
+  const markKey = (mark in MARKS ? mark : "brand") as keyof typeof MARKS;
+  const markMeta = MARKS[markKey];
 
   return (
     <header className={`site-nav${open ? " is-open" : ""}`}>
@@ -195,12 +196,8 @@ export function Nav() {
       >
         <ul ref={linksRef} className="nav-links">
           {links.map((link) => (
-            <li key={"path" in link ? link.path : link.hash}>
-              {"path" in link ? (
-                <Link href={link.path} onClick={close}>
-                  {link.label}
-                </Link>
-              ) : onHome ? (
+            <li key={link.hash}>
+              {onHome ? (
                 <a
                   href={`#${link.hash}`}
                   onClick={(e) => onHomeHashClick(e, link.hash)}

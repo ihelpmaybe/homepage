@@ -24,6 +24,8 @@
 .DS_Store
 *.pem
 blutstamm-site-*.zip
+ihelpmaybe-site-*.zip
+*.zip
 
 # debug
 npm-debug.log*

@@ -78,16 +78,18 @@ export function Nav() {
   const [open, setOpen] = useState(false);
   const mark = useSyncExternalStore(subscribeMark, getMark, () => "brand");
   const pathname = usePathname();
+  const [menuPath, setMenuPath] = useState(pathname);
+  // Close the drawer when the route changes (adjust state during render).
+  if (menuPath !== pathname) {
+    setMenuPath(pathname);
+    setOpen(false);
+  }
   const onHome = pathname === "/";
   const linksRef = useRef<HTMLUListElement>(null);
 
   useEffect(() => {
     hydrateMark();
   }, []);
-
-  useEffect(() => {
-    setOpen(false);
-  }, [pathname]);
 
   useEffect(() => {
     const ul = linksRef.current;

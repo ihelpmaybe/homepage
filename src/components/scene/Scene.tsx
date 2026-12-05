@@ -45,21 +45,21 @@ function Lights({ low }: { low: boolean }) {
 
 export function Scene() {
   const wrapRef = useRef<HTMLDivElement>(null);
-  const [tier, setTier] = useState<PerfTier>("high");
-  const [tabLive, setTabLive] = useState(true);
+  const [tier] = useState<PerfTier>(() => getPerfTier());
+  const [tabLive, setTabLive] = useState(
+    () => (typeof document === "undefined" ? true : !document.hidden),
+  );
   const [inView, setInView] = useState(true);
   const mark = useSyncExternalStore(subscribeMark, getMark, () => "brand");
 
   useEffect(() => {
     hydrateMark();
-    setTier(getPerfTier());
   }, []);
 
   useEffect(() => bindLogoTopSpin(), []);
 
   useEffect(() => {
     const sync = () => setTabLive(!document.hidden);
-    sync();
     document.addEventListener("visibilitychange", sync);
     return () => document.removeEventListener("visibilitychange", sync);
   }, []);

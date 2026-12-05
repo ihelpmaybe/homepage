@@ -73,6 +73,12 @@ html.intro-instant .site-shell {
   -webkit-tap-highlight-color: transparent;
 }
 
+.nav-toggle:focus-visible,
+.nav-brand:focus-visible {
+  outline: 2px solid #e619e6;
+  outline-offset: 3px;
+}
+
 .nav-toggle-bars,
 .nav-toggle-bars::before,
 .nav-toggle-bars::after {

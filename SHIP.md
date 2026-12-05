@@ -24,11 +24,23 @@ Set on the host only (not in git):
 NEXT_PUBLIC_SITE_URL=https://ihelpmaybe.github.io
 ```
 
-## Deploy
+## Deploy (GitHub Pages)
 
-Static export isn’t required — `next build` + `next start` (or the host’s Next adapter) is enough.
+`next.config.ts` uses `output: "export"`. Build then merge into the Pages repo **without** wiping child app peeks:
+
+```powershell
+npm ci
+npm run build
+# copy hub shell only — keep pulse-sandbox/, surveys/, peeks, etc.
+$out = "out"
+$hub = "..\ihelpmaybe.github.io"
+Copy-Item "$out\*" $hub -Recurse -Force
+# then push ihelpmaybe.github.io
+```
 
 After deploy: hard-refresh `/`, `/questionnaires`, `/support/about-crypto`, skip intro, hit a mid-page hash once.
+
+Local `next start` is not the Pages path — use `npx serve out` to preview the export.
 
 ## What not to do
 

@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Static Pages face lives in sibling ihelpmaybe.github.io
+  output: "export",
+  images: { unoptimized: true },
   // Dev browser uses 127.0.0.1 — without this, HMR/fonts are blocked
   allowedDevOrigins: ["127.0.0.1"],
   webpack: (config) => {

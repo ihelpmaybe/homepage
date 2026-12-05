@@ -31,7 +31,34 @@ function abs(path: string): string {
   return path;
 }
 
+/** Public tools rail — keep in sync with live Pages export. */
 export const workTiles: HubTile[] = [
+  {
+    id: "chain-brief",
+    name: "Chain Brief",
+    desc: "On-chain reports. You name it. I write what the public record shows.",
+    href: abs("/chain-brief/"),
+    icon: "/hub-icons/chain-brief.svg",
+    links: [{ kind: "live", label: "Live", href: abs("/chain-brief/") }],
+  },
+  {
+    id: "surveys",
+    name: "Surveys",
+    desc: "PulseChain network questionnaires — Demand first, then Talent. Donate on the page.",
+    href: abs("/surveys/"),
+    icon: "/hub-icons/surveys.svg",
+    links: [{ kind: "live", label: "Live", href: abs("/surveys/") }],
+  },
+  {
+    id: "pulse-sandbox",
+    name: "Pulse Sandbox",
+    desc: "Alpha desk demo. Empty map. Paste an RPC. Reads run in the browser.",
+    href: abs("/pulse-sandbox/"),
+    links: [
+      { kind: "live", label: "Demo", href: abs("/pulse-sandbox/") },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/pulse-sandbox` },
+    ],
+  },
   {
     id: "pulse-perch",
     name: "Pulse Perch",
@@ -90,20 +117,23 @@ export const workTiles: HubTile[] = [
   {
     id: "pulsetext",
     name: "PulseTEXT",
-    desc: "Tip on Pulse and send a spoken line to the live show",
+    desc: "Tip front + desktop Super Chat (0% cut) — same stack. Live face here; app from Free-Super-chat.",
     href: abs("/pulsetext/"),
+    icon: "/hub-icons/pulsetext.svg",
     links: [
       { kind: "live", label: "Live", href: abs("/pulsetext/") },
-      { kind: "github", label: "GitHub", href: `${GITHUB}/PulseTEXT-front` },
+      { kind: "peek", label: "Desk", href: abs("/free-super-chat/") },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/Free-Super-chat` },
     ],
   },
   {
     id: "tip-wallet",
     name: "Tip wallet",
     desc: "Android Pulse wallet — scan pay QRs, send, swap at 0% fee",
-    href: `${GITHUB}/Tip-wallet/releases`,
+    href: abs("/tip-wallet/"),
     icon: "/hub-icons/tip-wallet-purple.svg",
     links: [
+      { kind: "peek", label: "Peek", href: abs("/tip-wallet/") },
       { kind: "apk", label: "APK", href: `${GITHUB}/Tip-wallet/releases` },
       { kind: "github", label: "GitHub", href: `${GITHUB}/Tip-wallet` },
     ],
@@ -129,20 +159,6 @@ export const workTiles: HubTile[] = [
       { kind: "github", label: "GitHub", href: `${GITHUB}/lovense-emu` },
     ],
   },
-  {
-    id: "free-super-chat",
-    name: "Free Super chat",
-    desc: "Desktop Super Chat with 0% cut — download the build",
-    href: `${GITHUB}/Free-Super-chat`,
-    links: [
-      {
-        kind: "releases",
-        label: "Releases",
-        href: `${GITHUB}/Free-Super-chat/releases`,
-      },
-      { kind: "github", label: "GitHub", href: `${GITHUB}/Free-Super-chat` },
-    ],
-  },
 ];
 
 export const cloneTiles: HubTile[] = [
@@ -165,6 +181,7 @@ export const cloneTiles: HubTile[] = [
     name: "HEX daily stats",
     desc: "Day-by-day HEX stats with charts — glow when a move is huge",
     href: abs("/pulse-hex-daily/"),
+    icon: "/hub-icons/pulse-hex-daily.svg",
     credit: {
       label: "Credit: HEXDailyStats / hexstats.today",
       href: "https://hexstats.today/",
@@ -172,6 +189,54 @@ export const cloneTiles: HubTile[] = [
     links: [
       { kind: "live", label: "Live", href: abs("/pulse-hex-daily/") },
       { kind: "github", label: "GitHub", href: `${GITHUB}/pulse-hex-daily` },
+    ],
+  },
+  {
+    id: "thebestchart-archive",
+    name: "From the bottom",
+    desc: "Live HEX / Pulse from-the-bottom chart — public market data, no tracking",
+    href: abs("/thebestchart-archive/"),
+    icon: "/hub-icons/from-the-bottom.svg",
+    credit: {
+      label: "Inspired by thebestchart.com (gone)",
+      href: "https://web.archive.org/web/*/https://thebestchart.com/",
+    },
+    links: [
+      { kind: "live", label: "Live", href: abs("/thebestchart-archive/") },
+      {
+        kind: "github",
+        label: "GitHub",
+        href: `${GITHUB}/thebestchart-archive`,
+      },
+    ],
+  },
+  {
+    id: "hex-tv-guide",
+    name: "HEX TV Guide",
+    desc: "Community livestream board — starts empty, add the channels you want",
+    href: abs("/hex-tv-guide/"),
+    icon: "/hub-icons/hex-tv-guide.svg",
+    credit: {
+      label: "Inspired by HEXstreamers (gone)",
+      href: "https://github.com/togosh/hexstreamers",
+    },
+    links: [
+      { kind: "live", label: "Live", href: abs("/hex-tv-guide/") },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/hex-tv-guide` },
+    ],
+  },
+  {
+    id: "hex-channels",
+    name: "Hex Channels",
+    desc: "Crypto video channels as hexes. Our code. Saved public channel list.",
+    href: abs("/hex-channels/"),
+    links: [
+      { kind: "live", label: "Live", href: abs("/hex-channels/") },
+      {
+        kind: "github",
+        label: "GitHub",
+        href: `${GITHUB}/ihelpmaybe.github.io/tree/main/hex-channels`,
+      },
     ],
   },
 ];
@@ -183,6 +248,7 @@ export const hiddenWorkTiles: HubTile[] = [
     name: "Δ Discounts",
     desc: "Pulse Δ board — majors, memes, rotates, stake-pool backing",
     href: abs("/pulse-delta-discounts/"),
+    icon: "/hub-icons/pulse-delta.svg",
     links: [
       { kind: "live", label: "Live", href: abs("/pulse-delta-discounts/") },
       {
@@ -200,6 +266,7 @@ export const otherTiles: HubTile[] = [
     name: "Pulse alerts",
     desc: "Your own Telegram bot — ping on big PulseX / HEX swaps",
     href: `${GITHUB}/pulse-alerts`,
+    icon: "/hub-icons/kit-pulse-alerts.svg",
     links: [
       { kind: "github", label: "GitHub", href: `${GITHUB}/pulse-alerts` },
     ],

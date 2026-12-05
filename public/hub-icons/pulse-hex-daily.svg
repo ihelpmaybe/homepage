@@ -1,0 +1,6 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="HEX daily stats">
+  <rect x="24" y="28" width="80" height="76" rx="10" fill="none" stroke="#e6b84d" stroke-width="6"/>
+  <path d="M24 48h80" stroke="#e6b84d" stroke-width="6"/>
+  <path d="M44 20v16M84 20v16" stroke="#e8e8e8" stroke-width="6" stroke-linecap="round"/>
+  <path d="M40 72h14v20H40zM58 64h14v28H58zM76 80h14v12H76z" fill="#e6b84d"/>
+</svg>

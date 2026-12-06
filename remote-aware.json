@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "id": "homepage",
+  "name": "ihelpmaybe",
+  "visit_slug": "hub",
+  "public": true,
+  "repo": "https://github.com/ihelpmaybe/homepage",
+  "faces": [
+    { "role": "hub", "url": "https://ihelpmaybe.github.io/" },
+    { "role": "questionnaires", "url": "https://ihelpmaybe.github.io/questionnaires" },
+    { "role": "policy", "url": "https://ihelpmaybe.github.io/policy" },
+    { "role": "support", "url": "https://ihelpmaybe.github.io/support/about-crypto" }
+  ],
+  "health_url": null,
+  "dependabot": true,
+  "package_dirs": ["/"],
+  "footer": true,
+  "analytics": true,
+  "sealed": false,
+  "notes": "Public hub source is ihelpmaybe/homepage; Pages host is ihelpmaybe.github.io (deploy twin). Board id homepage; face name ihelpmaybe. Universal footer.js + visit slug hub. Org profile README repo ihelpmaybe/ihelpmaybe is not this product."
+}

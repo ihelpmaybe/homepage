@@ -63,11 +63,11 @@ export const workTiles: HubTile[] = [
     id: "pulse-perch",
     name: "Pulse Perch",
     desc: "Trezor wallet face for Pulse — bag, send, swap, WalletConnect",
-    href: `${PAGES}/pulse-trezor/`,
+    href: `${PAGES}/pulse-perch/`,
     icon: "/hub-icons/perch-icon.svg",
     links: [
-      { kind: "live", label: "Live", href: `${PAGES}/pulse-trezor/` },
-      { kind: "github", label: "GitHub", href: `${GITHUB}/pulse-trezor` },
+      { kind: "live", label: "Live", href: `${PAGES}/pulse-perch/` },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/pulse-perch` },
     ],
   },
   {
@@ -115,13 +115,13 @@ export const workTiles: HubTile[] = [
     ],
   },
   {
-    id: "pulsetext",
-    name: "PulseTEXT",
-    desc: "Tip page + desktop Super Chat (0% cut) — tip here; open Desk for the app download.",
-    href: abs("/pulsetext/"),
+    id: "free-super-chat",
+    name: "Free Super Chat",
+    desc: "0% fee Pulse tip page + desktop Super Chat — tip here; open Desk for the app download.",
+    href: abs("/free-super-chat/"),
     icon: "/hub-icons/pulsetext.svg",
     links: [
-      { kind: "live", label: "Live", href: abs("/pulsetext/") },
+      { kind: "live", label: "Tip", href: abs("/free-super-chat/tip/") },
       { kind: "peek", label: "Desk", href: abs("/free-super-chat/") },
       { kind: "github", label: "GitHub", href: `${GITHUB}/Free-Super-chat` },
     ],
@@ -141,7 +141,7 @@ export const workTiles: HubTile[] = [
   {
     id: "just-the-tip",
     name: "Just The Tip",
-    desc: "Local tip-to-buzz for Lovense / Intiface — no accounts, no keys. Short link: /lovense-emu → here.",
+    desc: "Local tip-to-buzz for Lovense / Intiface — no accounts, no keys.",
     href: `${PAGES}/Just-The-Tip/`,
     icon: "/hub-icons/just-the-tip-app.png",
     links: [
@@ -246,16 +246,6 @@ export const hiddenWorkTiles: HubTile[] = [
         label: "GitHub",
         href: `${GITHUB}/pulse-delta-discounts`,
       },
-    ],
-  },
-  {
-    id: "lovense-emu",
-    name: "lovense-emu",
-    desc: "Redirect stub → Just The Tip (not a hub peer card)",
-    href: `${PAGES}/Just-The-Tip/`,
-    links: [
-      { kind: "live", label: "Live", href: `${PAGES}/Just-The-Tip/` },
-      { kind: "github", label: "GitHub", href: `${GITHUB}/lovense-emu` },
     ],
   },
 ];

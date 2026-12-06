@@ -48,18 +48,18 @@ export const metadata: Metadata = {
     description,
     images: [
       {
-        url: "/logo-mark.png",
-        width: 1024,
-        height: 1024,
+        url: "/og.png",
+        width: 1200,
+        height: 630,
         alt: "ihelpmaybe",
       },
     ],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title,
     description,
-    images: ["/logo-mark.png"],
+    images: ["/og.png"],
   },
   robots: {
     index: true,

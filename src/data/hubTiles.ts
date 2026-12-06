@@ -117,7 +117,7 @@ export const workTiles: HubTile[] = [
   {
     id: "pulsetext",
     name: "PulseTEXT",
-    desc: "Tip front + desktop Super Chat (0% cut) — same stack. Live face here; app from Free-Super-chat.",
+    desc: "Tip page + desktop Super Chat (0% cut) — tip here; open Desk for the app download.",
     href: abs("/pulsetext/"),
     icon: "/hub-icons/pulsetext.svg",
     links: [
@@ -133,7 +133,7 @@ export const workTiles: HubTile[] = [
     href: abs("/tip-wallet/"),
     icon: "/hub-icons/tip-wallet-purple.svg",
     links: [
-      { kind: "peek", label: "Peek", href: abs("/tip-wallet/") },
+      { kind: "peek", label: "Web", href: abs("/tip-wallet/") },
       { kind: "apk", label: "APK", href: `${GITHUB}/Tip-wallet/releases` },
       { kind: "github", label: "GitHub", href: `${GITHUB}/Tip-wallet` },
     ],
@@ -141,22 +141,12 @@ export const workTiles: HubTile[] = [
   {
     id: "just-the-tip",
     name: "Just The Tip",
-    desc: "Local tip-to-buzz for Lovense / Intiface — no accounts, no keys",
+    desc: "Local tip-to-buzz for Lovense / Intiface — no accounts, no keys. Short link: /lovense-emu → here.",
     href: `${PAGES}/Just-The-Tip/`,
     icon: "/hub-icons/just-the-tip-app.png",
     links: [
       { kind: "live", label: "Live", href: `${PAGES}/Just-The-Tip/` },
       { kind: "github", label: "GitHub", href: `${GITHUB}/Just-The-Tip` },
-    ],
-  },
-  {
-    id: "lovense-emu",
-    name: "lovense-emu",
-    desc: "Short URL → Just The Tip (redirect stub, not an emulator host)",
-    href: `${PAGES}/Just-The-Tip/`,
-    links: [
-      { kind: "live", label: "Live", href: `${PAGES}/Just-The-Tip/` },
-      { kind: "github", label: "GitHub", href: `${GITHUB}/lovense-emu` },
     ],
   },
 ];
@@ -256,6 +246,16 @@ export const hiddenWorkTiles: HubTile[] = [
         label: "GitHub",
         href: `${GITHUB}/pulse-delta-discounts`,
       },
+    ],
+  },
+  {
+    id: "lovense-emu",
+    name: "lovense-emu",
+    desc: "Redirect stub → Just The Tip (not a hub peer card)",
+    href: `${PAGES}/Just-The-Tip/`,
+    links: [
+      { kind: "live", label: "Live", href: `${PAGES}/Just-The-Tip/` },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/lovense-emu` },
     ],
   },
 ];

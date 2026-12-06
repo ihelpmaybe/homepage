@@ -6,7 +6,7 @@ Not financial advice.
 
 Live site: [https://ihelpmaybe.github.io](https://ihelpmaybe.github.io)
 
-**Security auditors → [`AUDIT.md`](./AUDIT.md)** · **Ship → [`SHIP.md`](./SHIP.md)** · **Dev footguns → [`DEV.md`](./DEV.md)**
+**Auditors → [`AUDIT.md`](./AUDIT.md)** · **Ship → [`SHIP.md`](./SHIP.md)** · **Dev footguns → [`DEV.md`](./DEV.md)**
 
 ## Requirements
 

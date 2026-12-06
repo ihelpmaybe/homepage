@@ -48,7 +48,7 @@ npm run audit:grep
 3. Run `npm run audit:wallets` — prints the same list for offline review.
 4. Compare printed addresses to the live Support section (hard refresh).
 
-Footer tip jar is **PulseChain only** (`FOOTER_DONATION` in `wallets.ts`). Do not invent a second tip wallet for site chrome.
+Live tip jar is the **shared hub footer** (`footer.js` → `donate.json`, PulseChain only). `wallets.ts` keeps the same address for offline audit. Do not invent a second tip wallet for site chrome.
 
 ## Entry points (routes)
 

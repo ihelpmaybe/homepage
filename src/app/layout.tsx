@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Poppins } from "next/font/google";
+import { VisitPixel } from "@/components/VisitPixel";
 import "./globals.css";
 
 const poppins = Poppins({
@@ -101,8 +102,13 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         />
       </head>
       {/* Extensions / custom cursors often mutate body style before hydrate */}
-      <body className="min-h-full antialiased" suppressHydrationWarning>
+      <body
+        className="min-h-full antialiased"
+        data-ihmb-site="hub"
+        suppressHydrationWarning
+      >
         {children}
+        <VisitPixel />
       </body>
     </html>
   );

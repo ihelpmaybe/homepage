@@ -31,8 +31,9 @@ const nextConfig: NextConfig = {
             value: [
               "default-src 'self'",
               // Production hub does not need eval; keep unsafe-inline for Next boot CSS/script.
-              "script-src 'self' 'unsafe-inline'",
-              "style-src 'self' 'unsafe-inline'",
+              // Hub footer.js + visit pixel load from Pages (static export ignores these headers on GH Pages).
+              "script-src 'self' 'unsafe-inline' https://ihelpmaybe.github.io",
+              "style-src 'self' 'unsafe-inline' https://ihelpmaybe.github.io",
               "img-src 'self' data: blob: https:",
               "font-src 'self' data:",
               "connect-src 'self' https: wss: ws: blob:",

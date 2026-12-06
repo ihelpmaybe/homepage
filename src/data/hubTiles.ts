@@ -119,7 +119,7 @@ export const workTiles: HubTile[] = [
     name: "Free Super Chat",
     desc: "0% fee Pulse tip page + desktop Super Chat — tip here; open Desk for the app download.",
     href: abs("/free-super-chat/"),
-    icon: "/hub-icons/pulsetext.svg",
+    icon: "/hub-icons/free-super-chat.svg",
     links: [
       { kind: "live", label: "Tip", href: abs("/free-super-chat/tip/") },
       { kind: "peek", label: "Desk", href: abs("/free-super-chat/") },

@@ -4,6 +4,8 @@ Static Next.js site: intro, 3D Pulse/HEX marks, hub tools, contact, support.
 
 Not financial advice.
 
+Live site: [https://ihelpmaybe.github.io](https://ihelpmaybe.github.io)
+
 **Auditors → [`AUDIT.md`](./AUDIT.md)** · **Ship → [`SHIP.md`](./SHIP.md)** · **Dev footguns → [`DEV.md`](./DEV.md)**
 
 ## Requirements

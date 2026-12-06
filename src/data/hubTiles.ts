@@ -152,7 +152,7 @@ export const workTiles: HubTile[] = [
   {
     id: "lovense-emu",
     name: "lovense-emu",
-    desc: "Fake Lovense toy for testing tip-to-buzz without hardware",
+    desc: "Short URL → Just The Tip (redirect stub, not an emulator host)",
     href: `${PAGES}/Just-The-Tip/`,
     links: [
       { kind: "live", label: "Live", href: `${PAGES}/Just-The-Tip/` },

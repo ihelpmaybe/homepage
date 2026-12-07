@@ -1,5 +1,4 @@
 import { CONTACT_HANDLE, CONTACT_URL } from "@/data/contact";
-import { SiteFooter } from "./SiteFooter";
 import { CloneTools, OtherTools, WorkTools } from "./HubTools";
 import { NowCampaign } from "./NowCampaign";
 
@@ -59,8 +58,6 @@ export function Sections() {
           </a>
         </div>
       </section>
-
-      <SiteFooter />
     </>
   );
 }

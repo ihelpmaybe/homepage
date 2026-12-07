@@ -4,6 +4,7 @@ import { Splash } from "@/components/Splash";
 import { Nav } from "@/components/Nav";
 import { Hero } from "@/components/Hero";
 import { Sections } from "@/components/Sections";
+import { SiteFooter } from "@/components/SiteFooter";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
           <Hero />
           <Sections />
         </main>
+        <SiteFooter />
       </div>
       <Splash />
     </SmoothScroll>

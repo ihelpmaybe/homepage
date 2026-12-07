@@ -168,7 +168,7 @@ export function Nav() {
       >
         <Image
           src={markMeta.src}
-          alt={markMeta.alt}
+          alt=""
           width={36}
           height={36}
           className="nav-mark"

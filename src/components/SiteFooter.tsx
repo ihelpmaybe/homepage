@@ -8,7 +8,8 @@ import { IhmbFooter } from "./IhmbFooter";
 export function SiteFooter() {
   return (
     <>
-      <footer className="site-footer">
+      {/* Brand chrome — complementary so tip jar stays the only contentinfo (footer.js) */}
+      <aside className="site-footer" aria-label="Site">
         <div className="site-footer-meta">
           <span>ihelpmaybe</span>
           <a
@@ -23,7 +24,7 @@ export function SiteFooter() {
         <div className="site-footer-aside">
           <span className="site-footer-year">© 2027</span>
         </div>
-      </footer>
+      </aside>
       <IhmbFooter />
     </>
   );

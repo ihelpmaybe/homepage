@@ -5,20 +5,20 @@ import { HubRail } from "./HubRail";
 /** Featured teasers — full catalog lives in Browse (hub-nav.json). */
 const WORK_TEASER = [
   "chain-brief",
-  "bropulse",
-  "hex-clout",
   "free-super-chat",
   "tip-wallet",
+  "just-the-tip",
   "pulse-sandbox",
   "hex-watch",
+  "hex-stake-profit-sim",
 ];
 const CLONE_TEASER = [
+  "bropulse",
+  "hex-clout",
   "bake-hex-today",
   "hsi-today",
   "thebestchart-archive",
   "pulsechain-garden",
-  "hex-tv-guide",
-  "pulse-delta-discounts",
 ];
 
 function pick(tiles: typeof workTiles, ids: string[]) {

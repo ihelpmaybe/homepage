@@ -50,28 +50,6 @@ export const workTiles: HubTile[] = [
     links: [{ kind: "live", label: "Live", href: abs("/surveys/") }],
   },
   {
-    id: "bropulse",
-    name: "BroPulse",
-    desc: "PulseChain majors, coin boards, and bag check. Not financial advice.",
-    href: abs("/bropulse/"),
-    icon: "/hub-icons/bropulse.svg",
-    links: [
-      { kind: "live", label: "Live", href: abs("/bropulse/") },
-      { kind: "github", label: "GitHub", href: `${GITHUB}/bropulse` },
-    ],
-  },
-  {
-    id: "hex-clout",
-    name: "Hex Clout",
-    desc: "Unofficial HEX starter desk — tour, read-only bag, stake shells. Not financial advice.",
-    href: abs("/hex-clout/"),
-    icon: "/hub-icons/hex-clout.svg",
-    links: [
-      { kind: "live", label: "Live", href: abs("/hex-clout/") },
-      { kind: "github", label: "GitHub", href: `${GITHUB}/hex-clout` },
-    ],
-  },
-  {
     id: "pulse-sandbox",
     name: "Pulse Sandbox",
     desc: "Alpha desk demo. Empty map. Paste an RPC. Reads run in the browser.",
@@ -207,6 +185,36 @@ export const workTiles: HubTile[] = [
 ];
 
 export const cloneTiles: HubTile[] = [
+  {
+    id: "bropulse",
+    name: "BroPulse",
+    desc: "PulseChain majors, coin boards, and bag check. Not financial advice.",
+    href: abs("/bropulse/"),
+    icon: "/hub-icons/bropulse.svg",
+    credit: {
+      label: "Inspired by GoPulse-era Pulse boards",
+      href: "https://gopulse.com/",
+    },
+    links: [
+      { kind: "live", label: "Live", href: abs("/bropulse/") },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/bropulse` },
+    ],
+  },
+  {
+    id: "hex-clout",
+    name: "Hex Clout",
+    desc: "Unofficial HEX starter desk — tour, read-only bag, stake shells. Not financial advice.",
+    href: abs("/hex-clout/"),
+    icon: "/hub-icons/hex-clout.svg",
+    credit: {
+      label: "Job peer of AppHEX-style starter desks — rebuild, not scrape",
+      href: "https://apphex.win/",
+    },
+    links: [
+      { kind: "live", label: "Live", href: abs("/hex-clout/") },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/hex-clout` },
+    ],
+  },
   {
     id: "pulsechain-garden",
     name: "PulseChain Garden",

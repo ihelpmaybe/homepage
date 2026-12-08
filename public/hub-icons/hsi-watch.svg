@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="HSI Watch">
+  <circle cx="64" cy="64" r="40" fill="none" stroke="#ff6b9d" stroke-width="6"/>
+  <circle cx="64" cy="64" r="6" fill="#ff6b9d"/>
+  <path d="M64 36v28l18 12" fill="none" stroke="#e8e8e8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 18h48M40 110h48" stroke="#ff6b9d88" stroke-width="8" stroke-linecap="round"/>
+</svg>

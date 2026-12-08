@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="HSI Today">
+  <polygon points="64,18 104,40 104,88 64,110 24,88 24,40" fill="none" stroke="#ff6b9d" stroke-width="6"/>
+  <path d="M44 64h40M64 44v40" stroke="#e8e8e8" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="64" cy="64" r="10" fill="#ff6b9d"/>
+</svg>

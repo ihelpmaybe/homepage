@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, type MouseEvent } from "react";
-import gsap from "gsap";
+import gsap from "@/lib/gsap-boot";
 import { scrollToId } from "@/lib/scroll-to";
 
 const HERO_SEL = [".hero-brand", ".hero-line", ".hero-cta"] as const;
@@ -102,6 +102,21 @@ export function Hero() {
     if (ok) history.pushState(null, "", `#${id}`);
   };
 
+  const openBrowse = (e: MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    e.stopPropagation();
+    const api = (
+      window as Window & {
+        IHMB_CHROME?: { openBrowse?: (section?: string) => void };
+      }
+    ).IHMB_CHROME;
+    if (api?.openBrowse) {
+      api.openBrowse("work");
+      return;
+    }
+    goTo(e, "work");
+  };
+
   return (
     <section ref={root} id="top" className="hero">
       <div className="hero-brand-stage">
@@ -117,12 +132,12 @@ export function Hero() {
           <a
             className="btn btn-blood"
             href="#work"
-            onClick={(e) => goTo(e, "work")}
+            onClick={openBrowse}
           >
             <span className="btn-blood-fill" aria-hidden="true">
               <span className="btn-blood-wave" />
             </span>
-            <span className="btn-blood-label">See the tools</span>
+            <span className="btn-blood-label">Browse all tools</span>
           </a>
           <a
             className="btn btn-blood"

@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 import Lenis from "lenis";
-import gsap from "gsap";
+import gsap from "@/lib/gsap-boot";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { scrollState } from "@/lib/scroll-state";
 import { hashFromHref } from "@/lib/hash-from-href";

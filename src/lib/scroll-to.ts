@@ -1,4 +1,4 @@
-import gsap from "gsap";
+import gsap from "@/lib/gsap-boot";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { scrollState } from "@/lib/scroll-state";
 

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="HEX Stake Sim">
+  <defs>
+    <linearGradient id="hexStakeGrad" x1="20%" y1="10%" x2="80%" y2="90%">
+      <stop offset="0%" stop-color="#FE01FA"/>
+      <stop offset="45%" stop-color="#FF3D3D"/>
+      <stop offset="100%" stop-color="#FFDB01"/>
+    </linearGradient>
+  </defs>
+  <path
+    fill="url(#hexStakeGrad)"
+    d="M64 10 104 33v46L64 102 24 79V33z"
+    opacity="0.22"
+  />
+  <path
+    fill="none"
+    stroke="url(#hexStakeGrad)"
+    stroke-width="6"
+    stroke-linejoin="round"
+    d="M64 18 98 38v40L64 98 30 78V38z"
+  />
+  <path
+    fill="url(#hexStakeGrad)"
+    d="M44 78V54h10v24zm15 0V46h10v32zm15 0V58h10v20z"
+  />
+  <path
+    fill="none"
+    stroke="#e8e8e8"
+    stroke-width="4"
+    stroke-linecap="round"
+    d="M40 86h48"
+  />
+</svg>

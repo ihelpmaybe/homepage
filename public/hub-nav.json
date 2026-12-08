@@ -2,7 +2,7 @@
   "v": 1,
   "hub": "https://ihelpmaybe.github.io/",
   "allApps": "https://ihelpmaybe.github.io/#work",
-  "generatedAt": "2026-12-08T20:09:45.924Z",
+  "generatedAt": "2026-12-08T20:15:25.568Z",
   "sections": [
     {
       "id": "work",
@@ -41,52 +41,6 @@
               "kind": "live",
               "label": "Live",
               "href": "https://ihelpmaybe.github.io/surveys/"
-            }
-          ]
-        },
-        {
-          "id": "bropulse",
-          "visitSlug": "bropulse",
-          "paths": [
-            "/bropulse/"
-          ],
-          "name": "BroPulse",
-          "desc": "PulseChain majors, coin boards, and bag check. Not financial advice.",
-          "href": "https://ihelpmaybe.github.io/bropulse/",
-          "icon": "/hub-icons/bropulse.svg",
-          "links": [
-            {
-              "kind": "live",
-              "label": "Live",
-              "href": "https://ihelpmaybe.github.io/bropulse/"
-            },
-            {
-              "kind": "github",
-              "label": "GitHub",
-              "href": "https://github.com/ihelpmaybe/bropulse"
-            }
-          ]
-        },
-        {
-          "id": "hex-clout",
-          "visitSlug": "hex-clout",
-          "paths": [
-            "/hex-clout/"
-          ],
-          "name": "Hex Clout",
-          "desc": "Unofficial HEX starter desk — tour, read-only bag, stake shells. Not financial advice.",
-          "href": "https://ihelpmaybe.github.io/hex-clout/",
-          "icon": "/hub-icons/hex-clout.svg",
-          "links": [
-            {
-              "kind": "live",
-              "label": "Live",
-              "href": "https://ihelpmaybe.github.io/hex-clout/"
-            },
-            {
-              "kind": "github",
-              "label": "GitHub",
-              "href": "https://github.com/ihelpmaybe/hex-clout"
             }
           ]
         },
@@ -391,6 +345,52 @@
       "id": "clones",
       "label": "Clones",
       "tiles": [
+        {
+          "id": "bropulse",
+          "visitSlug": "bropulse",
+          "paths": [
+            "/bropulse/"
+          ],
+          "name": "BroPulse",
+          "desc": "PulseChain majors, coin boards, and bag check. Not financial advice.",
+          "href": "https://ihelpmaybe.github.io/bropulse/",
+          "icon": "/hub-icons/bropulse.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/bropulse/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/bropulse"
+            }
+          ]
+        },
+        {
+          "id": "hex-clout",
+          "visitSlug": "hex-clout",
+          "paths": [
+            "/hex-clout/"
+          ],
+          "name": "Hex Clout",
+          "desc": "Unofficial HEX starter desk — tour, read-only bag, stake shells. Not financial advice.",
+          "href": "https://ihelpmaybe.github.io/hex-clout/",
+          "icon": "/hub-icons/hex-clout.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/hex-clout/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/hex-clout"
+            }
+          ]
+        },
         {
           "id": "pulsechain-garden",
           "visitSlug": "garden",

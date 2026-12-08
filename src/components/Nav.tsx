@@ -128,12 +128,30 @@ export function Nav() {
 
   const close = () => setOpen(false);
 
-  /** Home-page hash jump — scroll only, never remount / replay intro */
+  /** Home-page hash jump — Tools/Clones/Other open Browse; else scroll. */
   const onHomeHashClick = (
     e: MouseEvent<HTMLAnchorElement>,
     hash: string,
   ) => {
     close();
+    const browseMap: Record<string, string> = {
+      work: "work",
+      clones: "clones",
+      other: "other",
+    };
+    const section = browseMap[hash];
+    if (section) {
+      e.preventDefault();
+      const api = (
+        window as Window & {
+          IHMB_CHROME?: { openBrowse?: (section?: string) => void };
+        }
+      ).IHMB_CHROME;
+      if (api?.openBrowse) {
+        api.openBrowse(section);
+        return;
+      }
+    }
     if (!document.getElementById(hash)) return;
     e.preventDefault();
     scrollToId(hash);

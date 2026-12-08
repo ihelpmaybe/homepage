@@ -2,41 +2,19 @@ import { cloneTiles, otherTiles, workTiles } from "@/data/hubTiles";
 import { HubNoscript } from "./HubNoscript";
 import { HubRail } from "./HubRail";
 
-/** Featured teasers — full catalog lives in Browse (hub-nav.json). */
-const WORK_TEASER = [
-  "chain-brief",
-  "free-super-chat",
-  "tip-wallet",
-  "just-the-tip",
-  "pulse-sandbox",
-  "hex-watch",
-  "hex-stake-profit-sim",
-];
-const CLONE_TEASER = [
-  "bropulse",
-  "hex-clout",
-  "bake-hex-today",
-  "hsi-today",
-  "thebestchart-archive",
-  "pulsechain-garden",
-];
-
-function pick(tiles: typeof workTiles, ids: string[]) {
-  const map = new Map(tiles.map((t) => [t.id, t]));
-  return ids.map((id) => map.get(id)).filter(Boolean) as typeof workTiles;
-}
+/** Full catalogs on the face — dense grid, no teaser cap. Browse stays for search/filter. */
 
 export function WorkTools() {
-  const teasers = pick(workTiles, WORK_TEASER);
   return (
     <>
       <HubRail
         id="work"
         eyebrow="Public tools"
         heading="My work"
-        lede="Featured Pulse / HEX faces — Browse for the full catalog."
-        items={teasers}
+        lede="Every public tool face — Live, Peek, and GitHub where they exist."
+        items={workTiles}
         browseSection="work"
+        layout="grid"
       />
       <HubNoscript heading="My work" items={workTiles} />
     </>
@@ -44,16 +22,16 @@ export function WorkTools() {
 }
 
 export function CloneTools() {
-  const teasers = pick(cloneTiles, CLONE_TEASER);
   return (
     <>
       <HubRail
         id="clones"
         eyebrow="Open clones"
         heading="Clones"
-        lede="Featured boards on public data — Browse for every clone."
-        items={teasers}
+        lede="Rebuild faces on public data — not scrapes of the originals."
+        items={cloneTiles}
         browseSection="clones"
+        layout="grid"
       />
       <HubNoscript heading="Clones" items={cloneTiles} />
     </>
@@ -67,9 +45,10 @@ export function OtherTools() {
         id="other"
         eyebrow="Extras"
         heading="Other things"
-        lede="Kits and extras — Browse for the full list."
+        lede="Kits and extras."
         items={otherTiles}
         browseSection="other"
+        layout="grid"
       />
       <HubNoscript heading="Other things" items={otherTiles} />
     </>

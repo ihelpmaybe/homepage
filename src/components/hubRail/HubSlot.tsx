@@ -20,25 +20,30 @@ export function HubSlot({ tile }: HubSlotProps) {
                 width={28}
                 height={28}
               />
-            ) : null}
+            ) : (
+              <span className="hub-card-icon hub-card-icon--blank" aria-hidden />
+            )}
             <span className="hub-card-name">{tile.name}</span>
           </span>
           <span className="hub-card-desc">{tile.desc}</span>
         </a>
-        {tile.credit ? (
-          tile.credit.href ? (
-            <a
-              className="hub-card-credit"
-              href={tile.credit.href}
-              rel="noopener"
-              target="_blank"
-            >
-              {tile.credit.label}
-            </a>
-          ) : (
-            <p className="hub-card-credit">{tile.credit.label}</p>
-          )
-        ) : null}
+        {tile.credit?.href ? (
+          <a
+            className="hub-card-credit"
+            href={tile.credit.href}
+            rel="noopener"
+            target="_blank"
+          >
+            {tile.credit.label}
+          </a>
+        ) : (
+          <p
+            className={`hub-card-credit${tile.credit ? "" : " is-empty"}`}
+            aria-hidden={tile.credit ? undefined : true}
+          >
+            {tile.credit?.label ?? ""}
+          </p>
+        )}
         {tile.links.length > 0 ? (
           <p className="hub-card-links">
             {tile.links.map((link) => (
@@ -52,7 +57,9 @@ export function HubSlot({ tile }: HubSlotProps) {
               </a>
             ))}
           </p>
-        ) : null}
+        ) : (
+          <p className="hub-card-links is-empty" aria-hidden="true" />
+        )}
       </div>
     </article>
   );

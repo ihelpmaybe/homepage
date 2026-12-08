@@ -4,6 +4,15 @@
  * Remove FREE RICHARD HEART when the campaign ends.
  */
 
+export const OHRH_SITE = {
+  id: "operation-help-richard-heart",
+  name: "Operation Help Richard Heart",
+  desc: "Case info, congressional contacts, and letter tools",
+  href: "https://operationhelprichardheart.org/",
+  badge: "Site",
+  pulse: true,
+} as const;
+
 export const RICHARD_DOC = {
   id: "free-richard-heart",
   name: "FREE RICHARD HEART",

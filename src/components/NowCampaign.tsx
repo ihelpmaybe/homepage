@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { RICHARD_DOC } from "@/data/campaign";
+import { OHRH_SITE, RICHARD_DOC } from "@/data/campaign";
 
 export function NowCampaign() {
   return (
@@ -11,6 +11,16 @@ export function NowCampaign() {
           Temporary campaign + short surveys — start Demand, then Talent.
         </p>
         <div className="now-grid">
+          <a
+            className="now-card now-card--pulse"
+            href={OHRH_SITE.href}
+            rel="noopener"
+            target="_blank"
+          >
+            <span className="now-card-name">{OHRH_SITE.name}</span>
+            <span className="now-card-desc">{OHRH_SITE.desc}</span>
+            <span className="now-card-badge">{OHRH_SITE.badge}</span>
+          </a>
           <a
             className="now-card now-card--pulse"
             href={RICHARD_DOC.href}

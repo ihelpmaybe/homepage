@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useRef, type ReactNode } from "react";
-import gsap from "gsap";
+import gsap from "@/lib/gsap-boot";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import type { HubTile } from "@/data/hubTiles";
 import { prefersReducedMotion } from "@/lib/device";
@@ -17,9 +17,18 @@ type HubRailProps = {
   heading: string;
   lede: ReactNode;
   items: HubTile[];
+  /** Opens Browse dialog filtered to this section when set. */
+  browseSection?: string;
 };
 
-export function HubRail({ id, eyebrow, heading, lede, items }: HubRailProps) {
+export function HubRail({
+  id,
+  eyebrow,
+  heading,
+  lede,
+  items,
+  browseSection,
+}: HubRailProps) {
   const sectionRef = useRef<HTMLElement>(null);
   const railRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
@@ -159,6 +168,29 @@ export function HubRail({ id, eyebrow, heading, lede, items }: HubRailProps) {
           <p className="eyebrow">{eyebrow}</p>
           <h2>{heading}</h2>
           <p className="lede">{lede}</p>
+          {browseSection ? (
+            <p className="hub-browse-cta">
+              <button
+                type="button"
+                className="btn btn-blood hub-browse-btn"
+                onClick={() => {
+                  const api = (
+                    window as Window & {
+                      IHMB_CHROME?: {
+                        openBrowse?: (section?: string) => void;
+                      };
+                    }
+                  ).IHMB_CHROME;
+                  api?.openBrowse?.(browseSection);
+                }}
+              >
+                <span className="btn-blood-fill" aria-hidden="true">
+                  <span className="btn-blood-wave" />
+                </span>
+                <span className="btn-blood-label">Browse all tools</span>
+              </button>
+            </p>
+          ) : null}
         </div>
 
         <div ref={railRef} className="video-rail hub-rail">

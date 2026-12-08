@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Bake HEX Today">
+  <rect x="28" y="40" width="72" height="56" rx="8" fill="none" stroke="#ff851f" stroke-width="6"/>
+  <path d="M44 40v-8a20 20 0 0 1 40 0v8" fill="none" stroke="#ffdb01" stroke-width="6" stroke-linecap="round"/>
+  <path d="M52 64h24M52 78h16" stroke="#e8e8e8" stroke-width="6" stroke-linecap="round"/>
+</svg>

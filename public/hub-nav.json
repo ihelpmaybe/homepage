@@ -1,0 +1,610 @@
+{
+  "v": 1,
+  "hub": "https://ihelpmaybe.github.io/",
+  "allApps": "https://ihelpmaybe.github.io/#work",
+  "generatedAt": "2026-12-08T20:09:45.924Z",
+  "sections": [
+    {
+      "id": "work",
+      "label": "Tools",
+      "tiles": [
+        {
+          "id": "chain-brief",
+          "visitSlug": "chain-brief",
+          "paths": [
+            "/chain-brief/"
+          ],
+          "name": "Chain Brief",
+          "desc": "On-chain reports. You name it. I write what the public record shows.",
+          "href": "https://ihelpmaybe.github.io/chain-brief/",
+          "icon": "/hub-icons/chain-brief.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/chain-brief/"
+            }
+          ]
+        },
+        {
+          "id": "surveys",
+          "visitSlug": "surveys",
+          "paths": [
+            "/surveys/"
+          ],
+          "name": "Surveys",
+          "desc": "PulseChain network questionnaires — Demand first, then Talent. Donate on the page.",
+          "href": "https://ihelpmaybe.github.io/surveys/",
+          "icon": "/hub-icons/surveys.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/surveys/"
+            }
+          ]
+        },
+        {
+          "id": "bropulse",
+          "visitSlug": "bropulse",
+          "paths": [
+            "/bropulse/"
+          ],
+          "name": "BroPulse",
+          "desc": "PulseChain majors, coin boards, and bag check. Not financial advice.",
+          "href": "https://ihelpmaybe.github.io/bropulse/",
+          "icon": "/hub-icons/bropulse.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/bropulse/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/bropulse"
+            }
+          ]
+        },
+        {
+          "id": "hex-clout",
+          "visitSlug": "hex-clout",
+          "paths": [
+            "/hex-clout/"
+          ],
+          "name": "Hex Clout",
+          "desc": "Unofficial HEX starter desk — tour, read-only bag, stake shells. Not financial advice.",
+          "href": "https://ihelpmaybe.github.io/hex-clout/",
+          "icon": "/hub-icons/hex-clout.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/hex-clout/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/hex-clout"
+            }
+          ]
+        },
+        {
+          "id": "pulse-sandbox",
+          "visitSlug": "sandbox",
+          "paths": [
+            "/pulse-sandbox/"
+          ],
+          "name": "Pulse Sandbox",
+          "desc": "Alpha desk demo. Empty map. Paste an RPC. Reads run in the browser.",
+          "href": "https://ihelpmaybe.github.io/pulse-sandbox/",
+          "icon": null,
+          "links": [
+            {
+              "kind": "live",
+              "label": "Demo",
+              "href": "https://ihelpmaybe.github.io/pulse-sandbox/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/pulse-sandbox"
+            }
+          ]
+        },
+        {
+          "id": "pulse-perch",
+          "visitSlug": "perch",
+          "paths": [
+            "/pulse-perch/",
+            "/pulse-trezor/",
+            "/pulse-perch-everywhere/"
+          ],
+          "name": "Pulse Perch",
+          "desc": "Trezor wallet face for Pulse — bag, send, swap, WalletConnect",
+          "href": "https://ihelpmaybe.github.io/pulse-perch/",
+          "icon": "/hub-icons/perch-icon.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/pulse-perch/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/pulse-perch"
+            }
+          ]
+        },
+        {
+          "id": "pulse-heartbeat",
+          "visitSlug": "pulse-heartbeat",
+          "paths": [
+            "/pulse-heartbeat/",
+            "/pls-eth-viz/"
+          ],
+          "name": "Pulse Heartbeat",
+          "desc": "Check if PulseChain is actually down — or just a bad RPC",
+          "href": "https://ihelpmaybe.github.io/pulse-heartbeat/",
+          "icon": "/hub-icons/pulse-heartbeat.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/pulse-heartbeat/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/pulse-heartbeat"
+            }
+          ]
+        },
+        {
+          "id": "hearts-archive",
+          "visitSlug": "hearts",
+          "paths": [
+            "/hearts-archive/",
+            "/hearts/"
+          ],
+          "name": "Heart’s Archive",
+          "desc": "On-chain newspaper — read + tip here; publish from Press ZIP",
+          "href": "https://ihelpmaybe.github.io/hearts-archive/",
+          "icon": "/hub-icons/hearts-archive.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/hearts-archive/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/hearts-archive"
+            }
+          ]
+        },
+        {
+          "id": "sellhex",
+          "visitSlug": "sellhex",
+          "paths": [
+            "/SellHEX/"
+          ],
+          "name": "SellHEX",
+          "desc": "Sell school for HEX — lessons, drills, and sell-path tools",
+          "href": "https://ihelpmaybe.github.io/SellHEX/#/school",
+          "icon": "/hub-icons/sellhex.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/SellHEX/#/school"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/SellHEX"
+            }
+          ]
+        },
+        {
+          "id": "hex-watch",
+          "visitSlug": "hex-watch",
+          "paths": [
+            "/hex-watch/"
+          ],
+          "name": "HEX Watch",
+          "desc": "Paste addresses — track HEX stakes on Ethereum and Pulse",
+          "href": "https://ihelpmaybe.github.io/hex-watch/",
+          "icon": "/hub-icons/hex-watch.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/hex-watch/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/HEX-watch"
+            }
+          ]
+        },
+        {
+          "id": "hex-stake-profit-sim",
+          "visitSlug": "hex-sim",
+          "paths": [
+            "/hex-stake-profit-sim/"
+          ],
+          "name": "HEX Stake Sim",
+          "desc": "Buy date → stake → USD P&L vs cost — inflation pulse and amount matrix",
+          "href": "https://ihelpmaybe.github.io/hex-stake-profit-sim/",
+          "icon": "/hub-icons/hex-stake-sim.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/hex-stake-profit-sim/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/hex-stake-profit-sim"
+            }
+          ]
+        },
+        {
+          "id": "hsi-watch",
+          "visitSlug": "hsi-watch",
+          "paths": [
+            "/HSI-watch/"
+          ],
+          "name": "HSI Watch",
+          "desc": "Watch Hedron HSIs and open loan liquidations on Ethereum and Pulse — no wallet, no bids",
+          "href": "https://ihelpmaybe.github.io/HSI-watch/",
+          "icon": "/hub-icons/hsi-watch.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/HSI-watch/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/HSI-watch"
+            }
+          ]
+        },
+        {
+          "id": "pulsetape",
+          "visitSlug": "pulsetape",
+          "paths": [
+            "/pulsetape/"
+          ],
+          "name": "PulseTape",
+          "desc": "PulseChain markets board + eHEX → pHEX lineage — chart matrix you can embed",
+          "href": "https://ihelpmaybe.github.io/pulsetape/",
+          "icon": "/hub-icons/pulsetape.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/pulsetape/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/pulsetape"
+            }
+          ]
+        },
+        {
+          "id": "free-super-chat",
+          "visitSlug": "free-super-chat",
+          "paths": [
+            "/free-super-chat/",
+            "/free-super-chat/tip/",
+            "/pulsetext/"
+          ],
+          "name": "Free Super Chat",
+          "desc": "0% fee Pulse tip page + desktop Super Chat — tip here; open Desk for the app download.",
+          "href": "https://ihelpmaybe.github.io/free-super-chat/",
+          "icon": "/hub-icons/free-super-chat.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Tip",
+              "href": "https://ihelpmaybe.github.io/free-super-chat/tip/"
+            },
+            {
+              "kind": "peek",
+              "label": "Desk",
+              "href": "https://ihelpmaybe.github.io/free-super-chat/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/Free-Super-chat"
+            }
+          ]
+        },
+        {
+          "id": "tip-wallet",
+          "visitSlug": "tip",
+          "paths": [
+            "/tip-wallet/",
+            "/tip/"
+          ],
+          "name": "Tip wallet",
+          "desc": "Android Pulse wallet — scan pay QRs, send, swap at 0% fee",
+          "href": "https://ihelpmaybe.github.io/tip-wallet/",
+          "icon": "/hub-icons/tip-wallet-purple.svg",
+          "links": [
+            {
+              "kind": "peek",
+              "label": "Web",
+              "href": "https://ihelpmaybe.github.io/tip-wallet/"
+            },
+            {
+              "kind": "apk",
+              "label": "APK",
+              "href": "https://github.com/ihelpmaybe/Tip-wallet/releases"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/Tip-wallet"
+            }
+          ]
+        },
+        {
+          "id": "just-the-tip",
+          "visitSlug": "just-the-tip",
+          "paths": [
+            "/Just-The-Tip/",
+            "/just-the-tip/",
+            "/lovense-emu/"
+          ],
+          "name": "Just The Tip",
+          "desc": "Local tip-to-buzz for Lovense / Intiface — no accounts, no keys.",
+          "href": "https://ihelpmaybe.github.io/Just-The-Tip/",
+          "icon": "/hub-icons/just-the-tip-app.png",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/Just-The-Tip/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/Just-The-Tip"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clones",
+      "label": "Clones",
+      "tiles": [
+        {
+          "id": "pulsechain-garden",
+          "visitSlug": "garden",
+          "paths": [
+            "/pulsechain-garden/"
+          ],
+          "name": "PulseChain Garden",
+          "desc": "Prompt garden for Richard Heart, HEX, and PulseChain art",
+          "href": "https://ihelpmaybe.github.io/pulsechain-garden/",
+          "icon": null,
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/pulsechain-garden/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/pulsechain-garden"
+            }
+          ]
+        },
+        {
+          "id": "pulse-delta-discounts",
+          "visitSlug": "delta",
+          "paths": [
+            "/pulse-delta-discounts/"
+          ],
+          "name": "Δ Discounts",
+          "desc": "Pulse Δ board — majors, memes, rotates, stake-pool backing",
+          "href": "https://ihelpmaybe.github.io/pulse-delta-discounts/",
+          "icon": "/hub-icons/pulse-delta.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/pulse-delta-discounts/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/pulse-delta-discounts"
+            }
+          ]
+        },
+        {
+          "id": "pulse-hex-daily",
+          "visitSlug": "pulse-hex-daily",
+          "paths": [
+            "/pulse-hex-daily/"
+          ],
+          "name": "HEX daily stats",
+          "desc": "Day-by-day HEX stats with charts — glow when a move is huge",
+          "href": "https://ihelpmaybe.github.io/pulse-hex-daily/",
+          "icon": "/hub-icons/pulse-hex-daily.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/pulse-hex-daily/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/pulse-hex-daily"
+            }
+          ]
+        },
+        {
+          "id": "thebestchart-archive",
+          "visitSlug": "chart",
+          "paths": [
+            "/thebestchart-archive/"
+          ],
+          "name": "From the bottom",
+          "desc": "Live HEX / Pulse from-the-bottom chart — public market data, no tracking",
+          "href": "https://ihelpmaybe.github.io/thebestchart-archive/",
+          "icon": "/hub-icons/from-the-bottom.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/thebestchart-archive/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/thebestchart-archive"
+            }
+          ]
+        },
+        {
+          "id": "hex-tv-guide",
+          "visitSlug": "guide",
+          "paths": [
+            "/hex-tv-guide/"
+          ],
+          "name": "HEX TV Guide",
+          "desc": "Community livestream board — starts empty, add the channels you want",
+          "href": "https://ihelpmaybe.github.io/hex-tv-guide/",
+          "icon": "/hub-icons/hex-tv-guide.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/hex-tv-guide/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/hex-tv-guide"
+            }
+          ]
+        },
+        {
+          "id": "hex-channels",
+          "visitSlug": "hex-channels",
+          "paths": [
+            "/hex-channels/"
+          ],
+          "name": "Hex Channels",
+          "desc": "Crypto video channels as hexes. Our code. Saved public channel list.",
+          "href": "https://ihelpmaybe.github.io/hex-channels/",
+          "icon": null,
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/hex-channels/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/ihelpmaybe.github.io/tree/main/hex-channels"
+            }
+          ]
+        },
+        {
+          "id": "bake-hex-today",
+          "visitSlug": "bake-hex-today",
+          "paths": [
+            "/bake-hex-today/"
+          ],
+          "name": "Bake HEX Today",
+          "desc": "View HEX stakes and estimate future income — Ethereum and PulseChain, read-only",
+          "href": "https://ihelpmaybe.github.io/bake-hex-today/",
+          "icon": "/hub-icons/bake-hex-today.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/bake-hex-today/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/bake-hex-today"
+            }
+          ]
+        },
+        {
+          "id": "hsi-today",
+          "visitSlug": "hsi-today",
+          "paths": [
+            "/hsi-today/"
+          ],
+          "name": "HSI Today",
+          "desc": "Read-only HSI viewer and Hedron liquidation auctions — not HSI Watch",
+          "href": "https://ihelpmaybe.github.io/hsi-today/",
+          "icon": "/hub-icons/hsi-today.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/hsi-today/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/hsi-today"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "label": "Other",
+      "tiles": [
+        {
+          "id": "pulse-alerts",
+          "visitSlug": "pulse-alerts",
+          "paths": [
+            "/pulse-alerts/"
+          ],
+          "name": "Pulse Automation",
+          "desc": "Your own Telegram bot — ping on big PulseX / HEX swaps",
+          "href": "https://ihelpmaybe.github.io/pulse-alerts/",
+          "icon": "/hub-icons/kit-pulse-alerts.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/pulse-alerts/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/pulse-alerts"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

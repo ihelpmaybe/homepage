@@ -50,6 +50,28 @@ export const workTiles: HubTile[] = [
     links: [{ kind: "live", label: "Live", href: abs("/surveys/") }],
   },
   {
+    id: "bropulse",
+    name: "BroPulse",
+    desc: "PulseChain majors, coin boards, and bag check. Not financial advice.",
+    href: abs("/bropulse/"),
+    icon: "/hub-icons/bropulse.svg",
+    links: [
+      { kind: "live", label: "Live", href: abs("/bropulse/") },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/bropulse` },
+    ],
+  },
+  {
+    id: "hex-clout",
+    name: "Hex Clout",
+    desc: "Unofficial HEX starter desk — tour, read-only bag, stake shells. Not financial advice.",
+    href: abs("/hex-clout/"),
+    icon: "/hub-icons/hex-clout.svg",
+    links: [
+      { kind: "live", label: "Live", href: abs("/hex-clout/") },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/hex-clout` },
+    ],
+  },
+  {
     id: "pulse-sandbox",
     name: "Pulse Sandbox",
     desc: "Alpha desk demo. Empty map. Paste an RPC. Reads run in the browser.",
@@ -112,6 +134,17 @@ export const workTiles: HubTile[] = [
     links: [
       { kind: "live", label: "Live", href: abs("/hex-watch/") },
       { kind: "github", label: "GitHub", href: `${GITHUB}/HEX-watch` },
+    ],
+  },
+  {
+    id: "hex-stake-profit-sim",
+    name: "HEX Stake Sim",
+    desc: "Buy date → stake → USD P&L vs cost — inflation pulse and amount matrix",
+    href: abs("/hex-stake-profit-sim/"),
+    icon: "/hub-icons/hex-stake-sim.svg",
+    links: [
+      { kind: "live", label: "Live", href: abs("/hex-stake-profit-sim/") },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/hex-stake-profit-sim` },
     ],
   },
   {
@@ -270,6 +303,36 @@ export const cloneTiles: HubTile[] = [
       },
     ],
   },
+  {
+    id: "bake-hex-today",
+    name: "Bake HEX Today",
+    desc: "View HEX stakes and estimate future income — Ethereum and PulseChain, read-only",
+    href: abs("/bake-hex-today/"),
+    icon: "/hub-icons/bake-hex-today.svg",
+    credit: {
+      label: "Job peer of stakehex.today — rebuild, not scrape",
+      href: "https://stakehex.today/",
+    },
+    links: [
+      { kind: "live", label: "Live", href: abs("/bake-hex-today/") },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/bake-hex-today` },
+    ],
+  },
+  {
+    id: "hsi-today",
+    name: "HSI Today",
+    desc: "Read-only HSI viewer and Hedron liquidation auctions — not HSI Watch",
+    href: abs("/hsi-today/"),
+    icon: "/hub-icons/hsi-today.svg",
+    credit: {
+      label: "Job peer of hedron.today — rebuild, not scrape",
+      href: "https://hedron.today/",
+    },
+    links: [
+      { kind: "live", label: "Live", href: abs("/hsi-today/") },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/hsi-today` },
+    ],
+  },
 ];
 
 /** Parked — not shown on the hub until ready. */
@@ -280,9 +343,10 @@ export const otherTiles: HubTile[] = [
     id: "pulse-alerts",
     name: "Pulse Automation",
     desc: "Your own Telegram bot — ping on big PulseX / HEX swaps",
-    href: `${GITHUB}/pulse-alerts`,
+    href: abs("/pulse-alerts/"),
     icon: "/hub-icons/kit-pulse-alerts.svg",
     links: [
+      { kind: "live", label: "Live", href: abs("/pulse-alerts/") },
       { kind: "github", label: "GitHub", href: `${GITHUB}/pulse-alerts` },
     ],
   },

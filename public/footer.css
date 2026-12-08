@@ -1,0 +1,82 @@
+/* Shared ihelpmaybe site footer — tip · Hub · Surveys · Socials · X */
+.ihmb-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem 0.55rem;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0.55rem 0.75rem 0.65rem;
+  border-top: 1px solid color-mix(in srgb, #666 70%, transparent);
+  font-family: ui-sans-serif, system-ui, "Segoe UI", sans-serif;
+  font-size: 0.72rem;
+  color: #9a9a9a;
+  background: transparent;
+  position: relative;
+}
+
+.ihmb-footer-label {
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ihmb-footer-addr {
+  font-family: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  font-size: 0.7rem;
+  color: #e8e8e8;
+  max-width: 100%;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  word-break: break-all;
+}
+
+.ihmb-footer-copy {
+  font: inherit;
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: inherit;
+  background: transparent;
+  border: 1px solid color-mix(in srgb, #666 70%, transparent);
+  border-radius: 4px;
+  padding: 0.12rem 0.4rem;
+  cursor: pointer;
+}
+
+.ihmb-footer-copy:hover,
+.ihmb-footer-copy:focus-visible {
+  color: #e8e8e8;
+  border-color: currentColor;
+  outline: none;
+}
+
+.ihmb-footer-link {
+  color: inherit;
+  font: inherit;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-bottom: 1px solid color-mix(in srgb, #666 70%, transparent);
+  margin-left: 0.15rem;
+}
+
+.ihmb-footer-link:hover,
+.ihmb-footer-link:focus-visible {
+  color: #e8e8e8;
+  border-bottom-color: currentColor;
+  outline: none;
+}
+
+@media (max-width: 720px) {
+  .ihmb-footer {
+    margin-bottom: 4.25rem;
+  }
+}

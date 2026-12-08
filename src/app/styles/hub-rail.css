@@ -1,4 +1,42 @@
-/* Rectangle hub cards in the video-rail scroll shell */
+/* Rectangle hub cards — dense grid (default) or horizontal video-rail shell */
+
+.section-hub-grid {
+  padding: 3.5rem 0 2.5rem;
+}
+
+.hub-grid-inner {
+  width: min(100% - 2.5rem, 92rem);
+  margin-inline: auto;
+}
+
+.hub-grid-heading {
+  margin-bottom: 1.25rem;
+}
+
+.hub-rail--grid {
+  overflow: visible;
+  width: 100%;
+}
+
+.hub-track--grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr));
+  gap: 0.85rem 0.95rem;
+  align-items: stretch;
+  width: 100%;
+}
+
+.hub-rail--grid .hub-slot {
+  flex: none;
+  width: auto;
+  margin-right: 0;
+  cursor: default;
+}
+
+.hub-rail--grid .hub-card {
+  min-height: 10.5rem;
+  height: 100%;
+}
 
 .hub-track {
   /* Match video-track: grow focused scale upward into padding, not the heading */
@@ -10,6 +48,17 @@
   width: min(72vw, 22rem);
   margin-right: 1.1rem;
   cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .hub-grid-inner {
+    width: min(100% - 1.25rem, 92rem);
+  }
+
+  .hub-track--grid {
+    grid-template-columns: repeat(auto-fill, minmax(12.5rem, 1fr));
+    gap: 0.7rem;
+  }
 }
 
 .hub-slot:last-child {
@@ -223,4 +272,20 @@ a.hub-card-credit:focus-visible {
 .hub-opt:focus-visible {
   outline: none;
   transform: translateY(-1px);
+}
+
+.hub-browse-cta {
+  margin: 0.85rem 0 0;
+}
+
+.hub-browse-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2.4rem;
+  padding: 0.45rem 1rem;
+  border: 0;
+  cursor: pointer;
+  font: inherit;
 }

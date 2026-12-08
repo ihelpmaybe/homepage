@@ -19,6 +19,11 @@ type HubRailProps = {
   items: HubTile[];
   /** Opens Browse dialog filtered to this section when set. */
   browseSection?: string;
+  /**
+   * `grid` — show every card in a dense multi-column wrap (default for catalogs).
+   * `rail` — horizontal pin-scroll showcase (legacy teaser mode).
+   */
+  layout?: "grid" | "rail";
 };
 
 export function HubRail({
@@ -28,12 +33,16 @@ export function HubRail({
   lede,
   items,
   browseSection,
+  layout = "grid",
 }: HubRailProps) {
   const sectionRef = useRef<HTMLElement>(null);
   const railRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
+  const isGrid = layout === "grid";
 
   useEffect(() => {
+    if (isGrid) return;
+
     const section = sectionRef.current;
     const rail = railRef.current;
     const track = trackRef.current;
@@ -155,16 +164,22 @@ export function HubRail({
       ro.disconnect();
       ctx.revert();
     };
-  }, [items.length]);
+  }, [items.length, isGrid]);
+
+  const sectionClass = isGrid
+    ? "section section-hub-grid"
+    : "section section-videos section-videos-pin";
 
   return (
-    <section
-      ref={sectionRef}
-      id={id}
-      className="section section-videos section-videos-pin"
-    >
-      <div className="videos-pin-inner">
-        <div className="section-inner videos-heading">
+    <section ref={sectionRef} id={id} className={sectionClass}>
+      <div className={isGrid ? "hub-grid-inner" : "videos-pin-inner"}>
+        <div
+          className={
+            isGrid
+              ? "section-inner hub-grid-heading"
+              : "section-inner videos-heading"
+          }
+        >
           <p className="eyebrow">{eyebrow}</p>
           <h2>{heading}</h2>
           <p className="lede">{lede}</p>
@@ -187,14 +202,26 @@ export function HubRail({
                 <span className="btn-blood-fill" aria-hidden="true">
                   <span className="btn-blood-wave" />
                 </span>
-                <span className="btn-blood-label">Browse all tools</span>
+                <span className="btn-blood-label">Browse / search</span>
               </button>
             </p>
           ) : null}
         </div>
 
-        <div ref={railRef} className="video-rail hub-rail">
-          <div ref={trackRef} className="video-track hub-track">
+        <div
+          ref={railRef}
+          className={
+            isGrid ? "hub-rail hub-rail--grid" : "video-rail hub-rail"
+          }
+        >
+          <div
+            ref={trackRef}
+            className={
+              isGrid
+                ? "hub-track hub-track--grid"
+                : "video-track hub-track"
+            }
+          >
             {items.map((tile) => (
               <HubSlot key={tile.id} tile={tile} />
             ))}

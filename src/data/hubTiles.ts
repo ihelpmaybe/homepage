@@ -137,21 +137,6 @@ export const workTiles: HubTile[] = [
     ],
   },
   {
-    id: "pulse-delta-discounts",
-    name: "Δ Discounts",
-    desc: "Pulse Δ board — majors, memes, rotates, stake-pool backing",
-    href: abs("/pulse-delta-discounts/"),
-    icon: "/hub-icons/pulse-delta.svg",
-    links: [
-      { kind: "live", label: "Live", href: abs("/pulse-delta-discounts/") },
-      {
-        kind: "github",
-        label: "GitHub",
-        href: `${GITHUB}/pulse-delta-discounts`,
-      },
-    ],
-  },
-  {
     id: "free-super-chat",
     name: "Free Super Chat",
     desc: "0% fee Pulse tip page + desktop Super Chat — tip here; open Desk for the app download.",
@@ -201,6 +186,25 @@ export const cloneTiles: HubTile[] = [
     links: [
       { kind: "live", label: "Live", href: `${PAGES}/pulsechain-garden/` },
       { kind: "github", label: "GitHub", href: `${GITHUB}/pulsechain-garden` },
+    ],
+  },
+  {
+    id: "pulse-delta-discounts",
+    name: "Δ Discounts",
+    desc: "Pulse Δ board — majors, memes, rotates, stake-pool backing",
+    href: abs("/pulse-delta-discounts/"),
+    icon: "/hub-icons/pulse-delta.svg",
+    credit: {
+      label: "Inspired by LookIntoMaxi Δ boards",
+      href: "https://x.com/LookIntoMaxi",
+    },
+    links: [
+      { kind: "live", label: "Live", href: abs("/pulse-delta-discounts/") },
+      {
+        kind: "github",
+        label: "GitHub",
+        href: `${GITHUB}/pulse-delta-discounts`,
+      },
     ],
   },
   {

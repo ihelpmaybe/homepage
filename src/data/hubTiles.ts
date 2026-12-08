@@ -115,6 +115,43 @@ export const workTiles: HubTile[] = [
     ],
   },
   {
+    id: "hsi-watch",
+    name: "HSI Watch",
+    desc: "Watch Hedron HSIs and open loan liquidations on Ethereum and Pulse — no wallet, no bids",
+    href: abs("/HSI-watch/"),
+    icon: "/hub-icons/hsi-watch.svg",
+    links: [
+      { kind: "live", label: "Live", href: abs("/HSI-watch/") },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/HSI-watch` },
+    ],
+  },
+  {
+    id: "pulsetape",
+    name: "PulseTape",
+    desc: "PulseChain markets board + eHEX → pHEX lineage — chart matrix you can embed",
+    href: abs("/pulsetape/"),
+    icon: "/hub-icons/pulsetape.svg",
+    links: [
+      { kind: "live", label: "Live", href: abs("/pulsetape/") },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/pulsetape` },
+    ],
+  },
+  {
+    id: "pulse-delta-discounts",
+    name: "Δ Discounts",
+    desc: "Pulse Δ board — majors, memes, rotates, stake-pool backing",
+    href: abs("/pulse-delta-discounts/"),
+    icon: "/hub-icons/pulse-delta.svg",
+    links: [
+      { kind: "live", label: "Live", href: abs("/pulse-delta-discounts/") },
+      {
+        kind: "github",
+        label: "GitHub",
+        href: `${GITHUB}/pulse-delta-discounts`,
+      },
+    ],
+  },
+  {
     id: "free-super-chat",
     name: "Free Super Chat",
     desc: "0% fee Pulse tip page + desktop Super Chat — tip here; open Desk for the app download.",
@@ -232,28 +269,20 @@ export const cloneTiles: HubTile[] = [
 ];
 
 /** Parked — not shown on the hub until ready. */
-export const hiddenWorkTiles: HubTile[] = [
-  {
-    id: "pulse-delta-discounts",
-    name: "Δ Discounts",
-    desc: "Pulse Δ board — majors, memes, rotates, stake-pool backing",
-    href: abs("/pulse-delta-discounts/"),
-    icon: "/hub-icons/pulse-delta.svg",
-    links: [
-      { kind: "live", label: "Live", href: abs("/pulse-delta-discounts/") },
-      {
-        kind: "github",
-        label: "GitHub",
-        href: `${GITHUB}/pulse-delta-discounts`,
-      },
-    ],
-  },
-];
+export const hiddenWorkTiles: HubTile[] = [];
 
 export const otherTiles: HubTile[] = [
   {
+    id: "ihmb-start",
+    name: "ihelpmaybe Start",
+    desc: "Dense product wall — every Live / Peek / kit face in one catalog",
+    href: abs("/start/"),
+    icon: "/hub-icons/ihmb-start.svg",
+    links: [{ kind: "live", label: "Live", href: abs("/start/") }],
+  },
+  {
     id: "pulse-alerts",
-    name: "Pulse alerts",
+    name: "Pulse Automation",
     desc: "Your own Telegram bot — ping on big PulseX / HEX swaps",
     href: `${GITHUB}/pulse-alerts`,
     icon: "/hub-icons/kit-pulse-alerts.svg",

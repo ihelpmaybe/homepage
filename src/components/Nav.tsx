@@ -20,14 +20,23 @@ import {
 } from "@/lib/mark-state";
 import { scrollToId } from "@/lib/scroll-to";
 
-const links = [
-  { hash: "now", label: "Now" },
-  { hash: "about", label: "About" },
-  { hash: "work", label: "Tools" },
-  { hash: "clones", label: "Clones" },
-  { hash: "other", label: "Other things" },
-  { hash: "contact", label: "Contact" },
-] as const;
+type NavLink =
+  | { kind: "hash"; hash: string; label: string }
+  | { kind: "href"; href: string; label: string };
+
+const links: NavLink[] = [
+  { kind: "hash", hash: "now", label: "Now" },
+  { kind: "hash", hash: "about", label: "About" },
+  { kind: "hash", hash: "work", label: "Tools" },
+  { kind: "hash", hash: "clones", label: "Clones" },
+  {
+    kind: "href",
+    href: "https://ihelpmaybe.github.io/start/",
+    label: "Start",
+  },
+  { kind: "hash", hash: "other", label: "Other things" },
+  { kind: "hash", hash: "contact", label: "Contact" },
+];
 
 /** Soft macOS-dock falloff — near cursor grows, neighbors ease back. */
 function bindNavDock(ul: HTMLUListElement) {
@@ -198,8 +207,16 @@ export function Nav() {
       >
         <ul ref={linksRef} className="nav-links">
           {links.map((link) => (
-            <li key={link.hash}>
-              {onHome ? (
+            <li key={link.kind === "hash" ? link.hash : link.href}>
+              {link.kind === "href" ? (
+                <a
+                  href={link.href}
+                  rel="noopener"
+                  onClick={close}
+                >
+                  {link.label}
+                </a>
+              ) : onHome ? (
                 <a
                   href={`#${link.hash}`}
                   onClick={(e) => onHomeHashClick(e, link.hash)}

@@ -277,14 +277,6 @@ export const hiddenWorkTiles: HubTile[] = [];
 
 export const otherTiles: HubTile[] = [
   {
-    id: "ihmb-start",
-    name: "ihelpmaybe Start",
-    desc: "Dense product wall — every Live / Peek / kit face in one catalog",
-    href: abs("/start/"),
-    icon: "/hub-icons/ihmb-start.svg",
-    links: [{ kind: "live", label: "Live", href: abs("/start/") }],
-  },
-  {
     id: "pulse-alerts",
     name: "Pulse Automation",
     desc: "Your own Telegram bot — ping on big PulseX / HEX swaps",

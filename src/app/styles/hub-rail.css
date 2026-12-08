@@ -139,6 +139,19 @@ a.hub-card-credit:focus-visible {
   grid-template-columns: 1fr;
 }
 
+/* Tip / Desk / GitHub (3 actions) — one row of thirds, not a fat 2+1 wrap */
+.hub-card-links:has(> :nth-child(3)) {
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 0.4rem;
+}
+
+.hub-card-links:has(> :nth-child(3)) .hub-opt {
+  min-height: 2.2rem;
+  padding: 0.35rem 0.4rem;
+  font-size: 0.66rem;
+  letter-spacing: 0.04em;
+}
+
 .hub-opt {
   display: inline-flex;
   align-items: center;

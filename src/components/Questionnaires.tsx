@@ -35,7 +35,7 @@ export function Questionnaires() {
           beats none.
         </p>
 
-        <h3 className="survey-h3">Do in order</h3>
+        <h2 className="survey-h3">Do in order</h2>
         <p className="survey-note">
           1 Demand · 2 Talent · then Projects → Content → Education → Onboarding
           → lane doors. Stop when you’ve said the useful part.
@@ -46,7 +46,7 @@ export function Questionnaires() {
           ))}
         </div>
 
-        <h3 className="survey-h3">Optional</h3>
+        <h2 className="survey-h3">Optional</h2>
         <p className="survey-note">Only if that lane is you — after 1–2.</p>
         <div className="survey-grid">
           {surveyOptional.map((door) => (

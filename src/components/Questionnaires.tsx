@@ -29,7 +29,7 @@ export function Questionnaires() {
         <p className="eyebrow">
           <Link href="/">ihelpmaybe</Link> · pulsechain network
         </p>
-        <h2>Questionnaires</h2>
+        <h1>Questionnaires</h1>
         <p className="lede">
           Do them in order. <strong>1 Demand → 2 Talent</strong> first. One form
           beats none.

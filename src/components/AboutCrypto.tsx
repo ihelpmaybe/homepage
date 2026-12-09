@@ -5,7 +5,7 @@ export function AboutCrypto() {
     <section className="section section-support page-about-crypto">
       <div className="section-inner" data-reveal>
         <p className="eyebrow">Support</p>
-        <h2>About cryptocurrency</h2>
+        <h1>About cryptocurrency</h1>
         <p className="donate-date">December 31, 2024</p>
 
         <div className="about-crypto-body">

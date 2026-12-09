@@ -36,6 +36,7 @@
   color: var(--red);
 }
 
+.section h1,
 .section h2 {
   margin: 0;
   font-family: var(--font-display);

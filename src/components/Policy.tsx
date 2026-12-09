@@ -8,7 +8,7 @@ export function Policy() {
     <section className="section section-policy page-policy">
       <div className="section-inner" data-reveal>
         <p className="eyebrow">Policy</p>
-        <h2>Site notes</h2>
+        <h1>Site notes</h1>
         {empty ? (
           <>
             <p className="lede">Nothing published here yet.</p>

@@ -24,9 +24,17 @@ Set on the host only (not in git):
 NEXT_PUBLIC_SITE_URL=https://ihelpmaybe.github.io
 ```
 
+## Local cohesion ship (no push)
+
+Builds hub-nav + chrome/footer kit into the Pages twin on disk:
+
+```powershell
+npm run ship:local
+```
+
 ## Deploy (GitHub Pages)
 
-`next.config.ts` uses `output: "export"`. Build then merge into the Pages repo **without** wiping child app peeks:
+`next.config.ts` uses `output: "export"`. Prefer `ship:local` then push the twin only when asked. Manual path:
 
 ```powershell
 npm ci

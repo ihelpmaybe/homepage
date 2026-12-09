@@ -13,7 +13,8 @@ import { buildIntroTimeline } from "./splash/buildIntroTimeline";
 import { finishIntro } from "./splash/finishIntro";
 import type { SeqItem } from "./splash/sequence";
 
-const INTRO_WATCHDOG_MS = 22_000;
+/** Hard unlock — long black splash reads as a down site. */
+const INTRO_WATCHDOG_MS = 8_000;
 
 /**
  * Intro: drop → bar → creed → logo → lasers → red vacuum.
@@ -192,6 +193,7 @@ export function Splash() {
       role="dialog"
       aria-modal="true"
       aria-label="Introduction"
+      onClick={() => endIntro(true)}
     >
       <div className="splash-black" aria-hidden />
       <div ref={boomRef} className="splash-boom" aria-hidden />

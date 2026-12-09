@@ -8,12 +8,12 @@
  * - Splash owns writes to `phase` / `red` / `absorb`.
  * - Scene marks / BloodFlood only read (except dropScreen positions).
  * - Always call `resetBloodVisuals()` if you abort the intro early.
- * - Once seen in this tab → sessionStorage so refresh / back never replay.
+ * - Once seen → localStorage so a new tab / next day does not replay the black lock.
  */
 
 export type IntroPhase = "boot" | "words" | "brand" | "red" | "suck" | "done";
 
-/** Tab session — survives refresh + history back; clears when the tab closes. */
+/** Persists across tabs and sessions. sessionStorage kept as a one-way migrate read. */
 export const INTRO_SEEN_KEY = "ihmb-intro-seen";
 
 /** In-memory mirror (soft nav keeps the module alive). */
@@ -22,18 +22,32 @@ let introSeen = false;
 function readPersistedIntroSeen(): boolean {
   if (typeof window === "undefined") return false;
   try {
-    return sessionStorage.getItem(INTRO_SEEN_KEY) === "1";
+    if (localStorage.getItem(INTRO_SEEN_KEY) === "1") return true;
+    if (sessionStorage.getItem(INTRO_SEEN_KEY) === "1") {
+      try {
+        localStorage.setItem(INTRO_SEEN_KEY, "1");
+      } catch {
+        /* ignore migrate write */
+      }
+      return true;
+    }
   } catch {
     return false;
   }
+  return false;
 }
 
 function writePersistedIntroSeen() {
   if (typeof window === "undefined") return;
   try {
+    localStorage.setItem(INTRO_SEEN_KEY, "1");
+  } catch {
+    /* private mode / quota — try session, then memory flag still works for soft nav */
+  }
+  try {
     sessionStorage.setItem(INTRO_SEEN_KEY, "1");
   } catch {
-    /* private mode / quota — memory flag still works for soft nav */
+    /* ignore */
   }
 }
 
@@ -59,7 +73,7 @@ export function resetBloodVisuals() {
   bloodState.absorb = 0;
 }
 
-/** Remember for this tab so refresh / Contact / Policy remounts never replay. */
+/** Remember so refresh / new tabs / Contact / Policy remounts never replay. */
 export function markIntroSeen() {
   introSeen = true;
   writePersistedIntroSeen();

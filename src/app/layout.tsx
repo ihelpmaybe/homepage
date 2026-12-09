@@ -40,9 +40,13 @@ export const metadata: Metadata = {
     apple: [{ url: "/apple-icon.png", sizes: "180x180", type: "image/png" }],
     shortcut: "/favicon.ico",
   },
+  alternates: {
+    canonical: "/",
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
+    url: siteUrl,
     siteName: title,
     title,
     description,
@@ -69,6 +73,19 @@ export const metadata: Metadata = {
     email: false,
     telephone: false,
     address: false,
+  },
+};
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: title,
+  url: siteUrl,
+  description,
+  publisher: {
+    "@type": "Organization",
+    name: title,
+    url: siteUrl,
   },
 };
 
@@ -99,6 +116,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           dangerouslySetInnerHTML={{
             __html: `(function(){try{try{if(localStorage.getItem('ihmb-nav-mark')==='hex')document.documentElement.classList.add('mark-hex');}catch(e){}var p=location.pathname;var r=window.matchMedia('(prefers-reduced-motion: reduce)').matches;var seen=false;try{seen=localStorage.getItem('ihmb-intro-seen')==='1'||sessionStorage.getItem('ihmb-intro-seen')==='1';}catch(e){}function unlock(){document.documentElement.classList.add('intro-done','intro-instant');document.documentElement.style.overflow='';document.body&&(document.body.style.overflow='');var s=document.querySelector('.splash');if(s){s.style.opacity='0';s.style.pointerEvents='none';}try{localStorage.setItem('ihmb-intro-seen','1');sessionStorage.setItem('ihmb-intro-seen','1');}catch(e){}}if(p!=='/'||r||seen){unlock();}else{document.addEventListener('click',function(e){var t=e.target;if(t&&t.closest&&(t.closest('.splash-skip')||t.closest('.splash'))){unlock();}},true);setTimeout(function(){if(!document.documentElement.classList.contains('intro-done'))unlock();},6000);}}catch(e){}})();`,
           }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
       {/* Extensions / custom cursors often mutate body style before hydrate */}

@@ -1,11 +1,10 @@
 /**
  * Community homework for the Call to Action page.
- * Helm: Richard Heart family → Operation Help Richard Heart.
- * Do what they ask (campaign kit) — not our old socials/surveys agenda.
+ * Helm: Operation Help Richard Heart (theirs) — not our campaign kit.
  */
 
 import { CONTACT_HANDLE, CONTACT_URL } from "@/data/contact";
-import { OHRH_SITE, RICHARD_DOC } from "@/data/campaign";
+import { OHRH_SITE } from "@/data/campaign";
 
 export type HomeworkItem = {
   id: string;
@@ -20,24 +19,15 @@ export type HomeworkItem = {
   badge?: string;
 };
 
-/** Do this first — their asks via the campaign kit. */
+/** Do this first — their operation only. */
 export const homeworkPrimary: HomeworkItem[] = [
-  {
-    id: "campaign-kit",
-    title: "Use the campaign kit",
-    why: "Operation Help Richard Heart — the Richard Heart family is at the helm. Do what they ask: what to say, who to contact, letter templates.",
-    href: RICHARD_DOC.href,
-    action: "Open kit",
-    rank: 1,
-    external: true,
-  },
   {
     id: "ohrh",
     title: OHRH_SITE.name,
-    why: "Official operation site — case info and tools from the people running the ask.",
+    why: "The Richard Heart family is at the helm. Do what they ask on their site — case info, contacts, and tools.",
     href: OHRH_SITE.href,
     action: "Open site",
-    badge: "Site",
+    rank: 1,
     external: true,
   },
 ];

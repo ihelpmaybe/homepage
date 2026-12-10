@@ -19,9 +19,7 @@ function HomeworkCard({
     ? "homework-door homework-door--loud"
     : "survey-card homework-card";
   const stepLabel =
-    item.rank != null
-      ? `Step ${item.rank}`
-      : item.badge ?? null;
+    item.rank != null ? `Step ${item.rank}` : item.badge ?? null;
   const body = featured ? (
     <>
       {stepLabel ? (
@@ -71,17 +69,15 @@ export function CallToAction() {
         </p>
         <h1>Call to action</h1>
         <p className="lede">
-          The Richard Heart family is at the helm. This is{" "}
-          <strong>{OHRH_SITE.name}</strong> — we do what they ask, not a
-          homework list we invented. Start with the campaign kit.
+          The Richard Heart family is at the helm. One job:{" "}
+          <strong>{OHRH_SITE.name}</strong> — do what they ask on their site.
         </p>
 
         <h2 className="survey-h3">Do this first</h2>
         <p className="survey-note">
-          One job: follow their asks. Open the kit, then the operation site if
-          you need the full case page.
+          Their operation. Follow their asks — not a kit we made.
         </p>
-        <div className="homework-doors">
+        <div className="homework-doors homework-doors--single">
           {homeworkPrimary.map((item) => (
             <HomeworkCard key={item.id} item={item} featured />
           ))}

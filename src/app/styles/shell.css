@@ -191,6 +191,47 @@ html.mark-hex .nav-brand span {
   color: #fff;
 }
 
+/* Top-right community homework — always visible, past the dock links */
+.nav-cta {
+  position: relative;
+  z-index: 22;
+  flex-shrink: 0;
+  margin-left: 0.35rem;
+  padding: 0.45rem 0.75rem;
+  border: 1px solid rgba(242, 235, 224, 0.28);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: #f2ebe0;
+  background: rgba(242, 235, 224, 0.04);
+  white-space: nowrap;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+.nav-cta:hover,
+.nav-cta:focus-visible {
+  color: #fff;
+  border-color: color-mix(in srgb, var(--accent-hot, #e619e6) 55%, #f2ebe0);
+  background: color-mix(in srgb, var(--accent-hot, #e619e6) 14%, transparent);
+  outline: none;
+}
+
+.nav-cta.is-active {
+  border-color: color-mix(in srgb, var(--accent-hot, #e619e6) 70%, #f2ebe0);
+  color: #fff;
+}
+
+.nav-cta:focus-visible {
+  outline: 2px solid #e619e6;
+  outline-offset: 3px;
+}
+
 @media (min-width: 960px) {
   .site-nav ul {
     gap: 1.35rem;
@@ -204,12 +245,24 @@ html.mark-hex .nav-brand span {
   }
 }
 
-/* Phone / small tablet: brand + hamburger, links in a panel */
+/* Phone / small tablet: brand + CTA + hamburger; links in a panel */
 @media (max-width: 899px) {
+  .site-nav {
+    flex-wrap: nowrap;
+  }
+
   .nav-toggle {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+  }
+
+  .nav-cta {
+    margin-left: auto;
+    margin-right: 0.35rem;
+    padding: 0.4rem 0.65rem;
+    font-size: 0.62rem;
+    letter-spacing: 0.08em;
   }
 
   /* Hidden while open — close via link, backdrop, brand, or Escape */

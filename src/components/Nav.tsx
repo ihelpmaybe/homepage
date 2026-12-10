@@ -207,17 +207,6 @@ export function Nav() {
         <span>ihelpmaybe</span>
       </Link>
 
-      <button
-        type="button"
-        className="nav-toggle"
-        aria-expanded={open}
-        aria-controls="site-nav-menu"
-        onClick={() => setOpen((v) => !v)}
-      >
-        <span className="nav-toggle-bars" aria-hidden />
-        <span className="sr-only">{open ? "Close menu" : "Open menu"}</span>
-      </button>
-
       <nav
         id="site-nav-menu"
         aria-label="Primary"
@@ -250,6 +239,28 @@ export function Nav() {
           ))}
         </ul>
       </nav>
+
+      <Link
+        href="/call-to-action"
+        className={`nav-cta${pathname === "/call-to-action" ? " is-active" : ""}`}
+        onClick={() => {
+          close();
+          if (!onHome) skipIntroNow();
+        }}
+      >
+        Call to action
+      </Link>
+
+      <button
+        type="button"
+        className="nav-toggle"
+        aria-expanded={open}
+        aria-controls="site-nav-menu"
+        onClick={() => setOpen((v) => !v)}
+      >
+        <span className="nav-toggle-bars" aria-hidden />
+        <span className="sr-only">{open ? "Close menu" : "Open menu"}</span>
+      </button>
     </header>
   );
 }

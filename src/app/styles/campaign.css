@@ -93,7 +93,11 @@
   color: color-mix(in srgb, var(--accent-hot) 75%, transparent);
 }
 
-/* Questionnaires page */
+/* Questionnaires + Call to action pages */
+
+.page-surveys {
+  padding-top: 7rem;
+}
 
 .page-surveys .section-inner {
   max-width: 72rem;
@@ -179,4 +183,76 @@
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: color-mix(in srgb, var(--accent-hot) 65%, transparent);
+}
+
+/* Call to action — two loud homework doors */
+.homework-doors {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16.5rem, 1fr));
+  gap: 0.85rem;
+  margin: 0 0 0.25rem;
+}
+
+.homework-door {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  min-height: 11rem;
+  padding: 1.25rem 1.3rem 1.15rem;
+  border-radius: 14px;
+  border: 1px solid var(--glow-deep);
+  background:
+    radial-gradient(
+      ellipse 90% 70% at 50% 0%,
+      var(--glow-deep-wash),
+      transparent 55%
+    ),
+    #0a0614;
+  color: #f2ecff;
+  text-decoration: none;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.homework-door--loud {
+  border-color: color-mix(in srgb, var(--accent-hot) 45%, var(--glow-deep));
+}
+
+.homework-door:hover,
+.homework-door:focus-visible {
+  border-color: var(--glow-hot);
+  box-shadow:
+    0 14px 36px rgba(0, 0, 0, 0.42),
+    0 0 0 1px var(--glow-hot-soft);
+  outline: none;
+}
+
+.homework-door-step {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-hot);
+}
+
+.homework-door-title {
+  font-size: clamp(1.25rem, 2.4vw, 1.55rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+}
+
+.homework-door-why {
+  flex: 1 1 auto;
+  font-size: 0.95rem;
+  line-height: 1.45;
+  color: rgba(242, 236, 255, 0.72);
+}
+
+.homework-door-go {
+  margin-top: 0.35rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #fff;
 }

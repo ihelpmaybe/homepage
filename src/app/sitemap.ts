@@ -8,9 +8,11 @@ const site =
 /** Public faces linked from the hub (canonical paths). */
 const faces: { path: string; changeFrequency: MetadataRoute.Sitemap[0]["changeFrequency"]; priority: number }[] = [
   { path: "/", changeFrequency: "weekly", priority: 1 },
+  { path: "/call-to-action", changeFrequency: "weekly", priority: 0.95 },
   { path: "/questionnaires", changeFrequency: "weekly", priority: 0.9 },
+  { path: "/socials/", changeFrequency: "weekly", priority: 0.9 },
   { path: "/start/", changeFrequency: "weekly", priority: 0.85 },
-  { path: "/surveys/", changeFrequency: "weekly", priority: 0.85 },
+  { path: "/surveys/", changeFrequency: "weekly", priority: 0.9 },
   { path: "/bake-hex-today/", changeFrequency: "weekly", priority: 0.8 },
   { path: "/bropulse/", changeFrequency: "daily", priority: 0.8 },
   { path: "/chain-brief/", changeFrequency: "weekly", priority: 0.8 },

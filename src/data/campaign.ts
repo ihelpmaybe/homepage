@@ -1,7 +1,6 @@
 /**
- * Temporary campaign + builder-network forms.
- * Source: surveys/campaign-free-richard-heart.md · ihelpmaybe.github.io/questionnaires/
- * Remove FREE RICHARD HEART when the campaign ends.
+ * Live campaign + builder-network forms.
+ * Case helm: Operation Help Richard Heart only (their site).
  */
 
 export const OHRH_SITE = {
@@ -10,15 +9,6 @@ export const OHRH_SITE = {
   desc: "Case info, congressional contacts, and letter tools",
   href: "https://operationhelprichardheart.org/",
   badge: "Site",
-  pulse: true,
-} as const;
-
-export const RICHARD_DOC = {
-  id: "free-richard-heart",
-  name: "FREE RICHARD HEART",
-  desc: "Campaign kit: what to say, who to contact, letter templates",
-  href: "https://docs.google.com/document/d/1RY5FGj8KCyX783s9WLq2aKIQ-C9rsLAo76nDOTpm8Ow/edit",
-  badge: "Google Doc",
   pulse: true,
 } as const;
 

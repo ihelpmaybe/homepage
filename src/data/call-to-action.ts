@@ -1,6 +1,6 @@
 /**
  * Community homework for the Call to Action page.
- * Helm: Operation Help Richard Heart (theirs) — not our campaign kit.
+ * Helm: Operation Help Richard Heart only (their site / their asks).
  */
 
 import { CONTACT_HANDLE, CONTACT_URL } from "@/data/contact";

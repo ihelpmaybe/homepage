@@ -75,7 +75,7 @@ export function CallToAction() {
 
         <h2 className="survey-h3">Do this first</h2>
         <p className="survey-note">
-          Their operation. Follow their asks — not a kit we made.
+          Their operation. Follow their asks.
         </p>
         <div className="homework-doors homework-doors--single">
           {homeworkPrimary.map((item) => (

@@ -1,6 +1,7 @@
 /**
  * Community homework for the Call to Action page.
- * #1 = Help the Richard Heart case. Then socials + surveys.
+ * Helm: Richard Heart family → Operation Help Richard Heart.
+ * Do what they ask (campaign kit) — not our old socials/surveys agenda.
  */
 
 import { CONTACT_HANDLE, CONTACT_URL } from "@/data/contact";
@@ -15,44 +16,28 @@ export type HomeworkItem = {
   action: string;
   rank?: number;
   external?: boolean;
+  /** Featured eyebrow when rank is omitted (e.g. Site · X · DMs). */
+  badge?: string;
 };
 
-/** Do these first — case help is #1. */
+/** Do this first — their asks via the campaign kit. */
 export const homeworkPrimary: HomeworkItem[] = [
   {
-    id: "ohrh",
-    title: OHRH_SITE.name,
-    why: "Most important right now — case info, congressional contacts, and letter tools.",
-    href: OHRH_SITE.href,
-    action: "Open site",
+    id: "campaign-kit",
+    title: "Use the campaign kit",
+    why: "Operation Help Richard Heart — the Richard Heart family is at the helm. Do what they ask: what to say, who to contact, letter templates.",
+    href: RICHARD_DOC.href,
+    action: "Open kit",
     rank: 1,
     external: true,
   },
   {
-    id: "free-richard-doc",
-    title: "Use the campaign kit",
-    why: "What to say, who to contact, letter templates — share and send.",
-    href: RICHARD_DOC.href,
-    action: "Open kit",
-    rank: 2,
-    external: true,
-  },
-  {
-    id: "join-socials",
-    title: "Join the socials",
-    why: "X groups, accounts, Telegram, Reddit — get in the rooms where the network talks.",
-    href: "https://ihelpmaybe.github.io/socials/",
-    action: "Open socials",
-    rank: 3,
-    external: true,
-  },
-  {
-    id: "do-surveys",
-    title: "Do the surveys",
-    why: "Start with Demand, then Talent. Tell the network what you need and what you can ship.",
-    href: "https://ihelpmaybe.github.io/surveys/",
-    action: "Open surveys",
-    rank: 4,
+    id: "ohrh",
+    title: OHRH_SITE.name,
+    why: "Official operation site — case info and tools from the people running the ask.",
+    href: OHRH_SITE.href,
+    action: "Open site",
+    badge: "Site",
     external: true,
   },
 ];
@@ -64,11 +49,28 @@ export const homeworkRequestAdd: HomeworkItem = {
   why: `Open X and DM ${CONTACT_HANDLE.replace("x.com/", "@")} with what you want on this list.`,
   href: CONTACT_URL,
   action: "Open X / DMs",
+  badge: "X · DMs",
   external: true,
 };
 
-/** Extra asks after the primary list. */
+/** Optional extras — not the main ask. */
 export const homeworkLater: HomeworkItem[] = [
+  {
+    id: "join-socials",
+    title: "Join the socials",
+    why: "X groups, accounts, Telegram, Reddit — rooms where the network talks.",
+    href: "https://ihelpmaybe.github.io/socials/",
+    action: "Open socials",
+    external: true,
+  },
+  {
+    id: "do-surveys",
+    title: "Do the surveys",
+    why: "Optional network forms — Demand, then Talent, if you want to fill them.",
+    href: "https://ihelpmaybe.github.io/surveys/",
+    action: "Open surveys",
+    external: true,
+  },
   {
     id: "questionnaires-order",
     title: "Finish surveys in order",

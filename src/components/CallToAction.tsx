@@ -6,6 +6,7 @@ import {
   type HomeworkItem,
 } from "@/data/call-to-action";
 import { CONTACT_HANDLE } from "@/data/contact";
+import { OHRH_SITE } from "@/data/campaign";
 
 function HomeworkCard({
   item,
@@ -17,13 +18,15 @@ function HomeworkCard({
   const className = featured
     ? "homework-door homework-door--loud"
     : "survey-card homework-card";
+  const stepLabel =
+    item.rank != null
+      ? `Step ${item.rank}`
+      : item.badge ?? null;
   const body = featured ? (
     <>
-      {item.rank != null ? (
-        <span className="homework-door-step">Step {item.rank}</span>
-      ) : (
-        <span className="homework-door-step">X · DMs</span>
-      )}
+      {stepLabel ? (
+        <span className="homework-door-step">{stepLabel}</span>
+      ) : null}
       <span className="homework-door-title">{item.title}</span>
       <span className="homework-door-why">{item.why}</span>
       <span className="homework-door-go">{item.action} →</span>
@@ -68,14 +71,15 @@ export function CallToAction() {
         </p>
         <h1>Call to action</h1>
         <p className="lede">
-          First job: <strong>help the Richard Heart case</strong>. Then join the
-          socials and do the surveys. Want something else on this list? DM on X.
+          The Richard Heart family is at the helm. This is{" "}
+          <strong>{OHRH_SITE.name}</strong> — we do what they ask, not a
+          homework list we invented. Start with the campaign kit.
         </p>
 
         <h2 className="survey-h3">Do this first</h2>
         <p className="survey-note">
-          Start at 1. The case is the top ask — kit next, then socials and
-          surveys.
+          One job: follow their asks. Open the kit, then the operation site if
+          you need the full case page.
         </p>
         <div className="homework-doors">
           {homeworkPrimary.map((item) => (
@@ -97,7 +101,7 @@ export function CallToAction() {
 
         <h2 className="survey-h3">After that</h2>
         <p className="survey-note">
-          Optional — after the case, socials, and surveys.
+          Optional — only if you still want network socials or surveys.
         </p>
         <div className="survey-grid">
           {homeworkLater.map((item) => (

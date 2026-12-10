@@ -8,15 +8,14 @@ export function NowCampaign() {
         <p className="eyebrow">Now</p>
         <h2>Live asks</h2>
         <p className="lede">
-          Community homework: help the Richard Heart case first, then socials
-          and surveys.
+          Operation Help Richard Heart — family at the helm; do what they ask
+          via the campaign kit.
         </p>
         <div className="now-grid">
           <Link className="now-card now-card--pulse" href="/call-to-action">
             <span className="now-card-name">Call to action</span>
             <span className="now-card-desc">
-              Help the Richard Heart case first — then socials, surveys, and
-              more
+              Campaign kit first — Operation Help Richard Heart, their asks
             </span>
             <span className="now-card-badge">/call-to-action</span>
           </Link>

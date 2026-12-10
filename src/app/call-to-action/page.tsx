@@ -8,14 +8,14 @@ import { SkipIntro } from "@/components/SkipIntro";
 export const metadata: Metadata = {
   title: "Call to action",
   description:
-    "Community homework: join PulseChain socials, do the surveys, or DM on X to request adds.",
+    "Community homework: help the Richard Heart case first, then socials and surveys. DM on X to request adds.",
   alternates: {
     canonical: "/call-to-action",
   },
   openGraph: {
     title: "Call to action — ihelpmaybe",
     description:
-      "Join the socials, do the surveys, or DM on X if you want something added.",
+      "Help the Richard Heart case first. Then socials, surveys, or DM on X to request adds.",
     url: "/call-to-action",
   },
 };

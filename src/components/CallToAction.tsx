@@ -68,15 +68,14 @@ export function CallToAction() {
         </p>
         <h1>Call to action</h1>
         <p className="lede">
-          Two jobs for everyone: <strong>join the socials</strong>, then{" "}
-          <strong>do the surveys</strong>. Want something else on this list?
-          DM on X.
+          First job: <strong>help the Richard Heart case</strong>. Then join the
+          socials and do the surveys. Want something else on this list? DM on X.
         </p>
 
         <h2 className="survey-h3">Do this first</h2>
         <p className="survey-note">
-          One, then two. Socials put you in the rooms. Surveys tell the network
-          what to build.
+          Start at 1. The case is the top ask — kit next, then socials and
+          surveys.
         </p>
         <div className="homework-doors">
           {homeworkPrimary.map((item) => (
@@ -98,7 +97,7 @@ export function CallToAction() {
 
         <h2 className="survey-h3">After that</h2>
         <p className="survey-note">
-          Optional — only when socials and surveys are done.
+          Optional — after the case, socials, and surveys.
         </p>
         <div className="survey-grid">
           {homeworkLater.map((item) => (

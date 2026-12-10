@@ -8,14 +8,15 @@ export function NowCampaign() {
         <p className="eyebrow">Now</p>
         <h2>Live asks</h2>
         <p className="lede">
-          Community homework first: join socials, do surveys. Campaign asks
-          after that.
+          Community homework: help the Richard Heart case first, then socials
+          and surveys.
         </p>
         <div className="now-grid">
           <Link className="now-card now-card--pulse" href="/call-to-action">
             <span className="now-card-name">Call to action</span>
             <span className="now-card-desc">
-              Join the socials, then do the surveys — two jobs for everyone
+              Help the Richard Heart case first — then socials, surveys, and
+              more
             </span>
             <span className="now-card-badge">/call-to-action</span>
           </Link>

@@ -2,7 +2,7 @@
   "v": 1,
   "hub": "https://ihelpmaybe.github.io/",
   "allApps": "https://ihelpmaybe.github.io/#work",
-  "generatedAt": "2026-12-10T14:33:03.418Z",
+  "generatedAt": "2026-12-10T14:35:41.370Z",
   "sections": [
     {
       "id": "work",
@@ -319,9 +319,9 @@
           "visitSlug": "pulse-glance",
           "paths": [],
           "name": "Pulse Glance",
-          "desc": "DexScreener watchlist + Pulse heartbeat — phone widget and Wear OS",
+          "desc": "Smartwatch + phone — DexScreener watchlist and Pulse heartbeat",
           "href": "https://github.com/ihelpmaybe/pulse-glance",
-          "icon": null,
+          "icon": "/hub-icons/pulse-glance.svg",
           "links": [
             {
               "kind": "apk",
@@ -340,9 +340,9 @@
           "visitSlug": "hex-countdown",
           "paths": [],
           "name": "Hex Countdown",
-          "desc": "HEX stake end + 14-day grace — phone widget and Wear OS",
+          "desc": "Smartwatch + phone — HEX stake end and 14-day grace",
           "href": "https://github.com/ihelpmaybe/hex-countdown",
-          "icon": null,
+          "icon": "/hub-icons/hex-countdown.svg",
           "links": [
             {
               "kind": "apk",

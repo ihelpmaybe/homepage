@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Hex Countdown smartwatch">
+  <!-- bands -->
+  <rect x="46" y="8" width="36" height="18" rx="6" fill="#3a2a18"/>
+  <rect x="46" y="102" width="36" height="18" rx="6" fill="#3a2a18"/>
+  <!-- case -->
+  <rect x="30" y="22" width="68" height="84" rx="18" fill="#120c08" stroke="#ff851f" stroke-width="4"/>
+  <!-- screen -->
+  <rect x="40" y="34" width="48" height="52" rx="10" fill="#1a120c"/>
+  <!-- countdown digits -->
+  <text x="64" y="62" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="700" fill="#ffdb01">14</text>
+  <text x="64" y="76" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="9" font-weight="600" fill="#ff851f">DAYS</text>
+  <!-- crown -->
+  <rect x="96" y="52" width="6" height="14" rx="2" fill="#ff851f"/>
+</svg>

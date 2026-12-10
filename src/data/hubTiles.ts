@@ -172,6 +172,26 @@ export const workTiles: HubTile[] = [
     ],
   },
   {
+    id: "pulse-glance",
+    name: "Pulse Glance",
+    desc: "DexScreener watchlist + Pulse heartbeat — phone widget and Wear OS",
+    href: `${GITHUB}/pulse-glance`,
+    links: [
+      { kind: "apk", label: "APK", href: `${GITHUB}/pulse-glance/releases/latest` },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/pulse-glance` },
+    ],
+  },
+  {
+    id: "hex-countdown",
+    name: "Hex Countdown",
+    desc: "HEX stake end + 14-day grace — phone widget and Wear OS",
+    href: `${GITHUB}/hex-countdown`,
+    links: [
+      { kind: "apk", label: "APK", href: `${GITHUB}/hex-countdown/releases/latest` },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/hex-countdown` },
+    ],
+  },
+  {
     id: "just-the-tip",
     name: "Just The Tip",
     desc: "Local tip-to-buzz for Lovense / Intiface — no accounts, no keys.",

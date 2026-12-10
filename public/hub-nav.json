@@ -2,7 +2,7 @@
   "v": 1,
   "hub": "https://ihelpmaybe.github.io/",
   "allApps": "https://ihelpmaybe.github.io/#work",
-  "generatedAt": "2026-12-10T08:14:57.671Z",
+  "generatedAt": "2026-12-10T14:33:03.418Z",
   "sections": [
     {
       "id": "work",
@@ -311,6 +311,48 @@
               "kind": "github",
               "label": "GitHub",
               "href": "https://github.com/ihelpmaybe/Tip-wallet"
+            }
+          ]
+        },
+        {
+          "id": "pulse-glance",
+          "visitSlug": "pulse-glance",
+          "paths": [],
+          "name": "Pulse Glance",
+          "desc": "DexScreener watchlist + Pulse heartbeat — phone widget and Wear OS",
+          "href": "https://github.com/ihelpmaybe/pulse-glance",
+          "icon": null,
+          "links": [
+            {
+              "kind": "apk",
+              "label": "APK",
+              "href": "https://github.com/ihelpmaybe/pulse-glance/releases/latest"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/pulse-glance"
+            }
+          ]
+        },
+        {
+          "id": "hex-countdown",
+          "visitSlug": "hex-countdown",
+          "paths": [],
+          "name": "Hex Countdown",
+          "desc": "HEX stake end + 14-day grace — phone widget and Wear OS",
+          "href": "https://github.com/ihelpmaybe/hex-countdown",
+          "icon": null,
+          "links": [
+            {
+              "kind": "apk",
+              "label": "APK",
+              "href": "https://github.com/ihelpmaybe/hex-countdown/releases/latest"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/hex-countdown"
             }
           ]
         },

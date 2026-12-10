@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="hex calculator">
+  <rect x="30" y="22" width="68" height="84" rx="10" fill="none" stroke="#ffdb01" stroke-width="6"/>
+  <rect x="42" y="36" width="44" height="16" rx="4" fill="none" stroke="#e8e8e8" stroke-width="5"/>
+  <circle cx="48" cy="72" r="5" fill="#ff851f"/>
+  <circle cx="64" cy="72" r="5" fill="#ff851f"/>
+  <circle cx="80" cy="72" r="5" fill="#ff851f"/>
+  <circle cx="48" cy="90" r="5" fill="#e8e8e8"/>
+  <circle cx="64" cy="90" r="5" fill="#e8e8e8"/>
+  <circle cx="80" cy="90" r="5" fill="#ffdb01"/>
+</svg>

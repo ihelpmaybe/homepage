@@ -238,6 +238,21 @@ export const cloneTiles: HubTile[] = [
     ],
   },
   {
+    id: "hex-calculator",
+    name: "hex calculator",
+    desc: "Unofficial HEX mining calculator — open source. Not financial advice.",
+    href: abs("/hex-calculator/"),
+    icon: "/hub-icons/hex-calculator.svg",
+    credit: {
+      label: "Job peer of HexCalc / hexcalc.net — rebuild, not scrape",
+      href: "https://hexcalc.net/",
+    },
+    links: [
+      { kind: "live", label: "Live", href: abs("/hex-calculator/") },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/hex-calculator` },
+    ],
+  },
+  {
     id: "pulsechain-garden",
     name: "PulseChain Garden",
     desc: "Prompt garden for Richard Heart, HEX, and PulseChain art",

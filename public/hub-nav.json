@@ -2,7 +2,7 @@
   "v": 1,
   "hub": "https://ihelpmaybe.github.io/",
   "allApps": "https://ihelpmaybe.github.io/#work",
-  "generatedAt": "2026-12-10T14:35:41.370Z",
+  "generatedAt": "2026-12-10T14:42:59.694Z",
   "sections": [
     {
       "id": "work",
@@ -430,6 +430,29 @@
               "kind": "github",
               "label": "GitHub",
               "href": "https://github.com/ihelpmaybe/hex-clout"
+            }
+          ]
+        },
+        {
+          "id": "hex-calculator",
+          "visitSlug": "hex-calculator",
+          "paths": [
+            "/hex-calculator/"
+          ],
+          "name": "hex calculator",
+          "desc": "Unofficial HEX mining calculator — open source. Not financial advice.",
+          "href": "https://ihelpmaybe.github.io/hex-calculator/",
+          "icon": "/hub-icons/hex-calculator.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://ihelpmaybe.github.io/hex-calculator/"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/hex-calculator"
             }
           ]
         },

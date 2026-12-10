@@ -3,6 +3,8 @@
  * Primary job: join socials + do surveys. Edit this list as asks change.
  */
 
+import { CONTACT_HANDLE, CONTACT_URL } from "@/data/contact";
+
 export type HomeworkItem = {
   id: string;
   title: string;
@@ -35,6 +37,16 @@ export const homeworkPrimary: HomeworkItem[] = [
     external: true,
   },
 ];
+
+/** Request new homework / CTA items via X DMs. */
+export const homeworkRequestAdd: HomeworkItem = {
+  id: "request-add-dm",
+  title: "Want something added?",
+  why: `Open X and DM ${CONTACT_HANDLE.replace("x.com/", "@")} with what you want on this list.`,
+  href: CONTACT_URL,
+  action: "Open X / DMs",
+  external: true,
+};
 
 /** Extra asks after socials + surveys are done. */
 export const homeworkLater: HomeworkItem[] = [

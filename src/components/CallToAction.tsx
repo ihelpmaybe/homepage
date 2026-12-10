@@ -2,8 +2,10 @@ import Link from "next/link";
 import {
   homeworkLater,
   homeworkPrimary,
+  homeworkRequestAdd,
   type HomeworkItem,
 } from "@/data/call-to-action";
+import { CONTACT_HANDLE } from "@/data/contact";
 
 function HomeworkCard({
   item,
@@ -17,7 +19,11 @@ function HomeworkCard({
     : "survey-card homework-card";
   const body = featured ? (
     <>
-      <span className="homework-door-step">Step {item.rank}</span>
+      {item.rank != null ? (
+        <span className="homework-door-step">Step {item.rank}</span>
+      ) : (
+        <span className="homework-door-step">X · DMs</span>
+      )}
       <span className="homework-door-title">{item.title}</span>
       <span className="homework-door-why">{item.why}</span>
       <span className="homework-door-go">{item.action} →</span>
@@ -63,7 +69,8 @@ export function CallToAction() {
         <h1>Call to action</h1>
         <p className="lede">
           Two jobs for everyone: <strong>join the socials</strong>, then{" "}
-          <strong>do the surveys</strong>. Finish those before anything else.
+          <strong>do the surveys</strong>. Want something else on this list?
+          DM on X.
         </p>
 
         <h2 className="survey-h3">Do this first</h2>
@@ -75,6 +82,18 @@ export function CallToAction() {
           {homeworkPrimary.map((item) => (
             <HomeworkCard key={item.id} item={item} featured />
           ))}
+        </div>
+
+        <h2 className="survey-h3">Request an add</h2>
+        <p className="survey-note">
+          Missing homework? Open{" "}
+          <a href={homeworkRequestAdd.href} rel="noopener" target="_blank">
+            {CONTACT_HANDLE}
+          </a>{" "}
+          and send a DM with what to add.
+        </p>
+        <div className="homework-doors homework-doors--single">
+          <HomeworkCard item={homeworkRequestAdd} featured />
         </div>
 
         <h2 className="survey-h3">After that</h2>

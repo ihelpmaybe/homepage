@@ -16,6 +16,7 @@ export const VISIT_SLUG_BY_TILE_ID = {
   "hex-stake-profit-sim": "hex-sim",
   "hsi-watch": "hsi-watch",
   pulsetape: "pulsetape",
+  bubbles: "bubbles",
   "free-super-chat": "free-super-chat",
   "tip-wallet": "tip",
   "just-the-tip": "just-the-tip",

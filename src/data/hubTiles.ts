@@ -148,6 +148,17 @@ export const workTiles: HubTile[] = [
     ],
   },
   {
+    id: "bubbles",
+    name: "Bubbles",
+    desc: "Pulse, global, Pump Tires, and HEX creators as size-scaled packs — not financial advice",
+    href: abs("/bubbles/"),
+    icon: "/hub-icons/bubbles.svg",
+    links: [
+      { kind: "live", label: "Live", href: abs("/bubbles/") },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/bubbles` },
+    ],
+  },
+  {
     id: "free-super-chat",
     name: "Free Super Chat",
     desc: "0% fee Pulse tip page + desktop Super Chat — tip here; open Desk for the app download.",

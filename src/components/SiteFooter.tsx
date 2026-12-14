@@ -2,13 +2,12 @@ import { UNBLOCK_FORM } from "@/data/campaign";
 import { IhmbFooter } from "./IhmbFooter";
 
 /**
- * Hub chrome above the shared tip footer: brand + Twitter unblock.
- * Tip jar / Hub / Surveys / Socials / X live in IhmbFooter (donate.json).
+ * Hub chrome above the shared footer: brand + Twitter unblock.
+ * Hub / Surveys / Socials / X live in IhmbFooter.
  */
 export function SiteFooter() {
   return (
     <>
-      {/* Brand chrome — complementary so tip jar stays the only contentinfo (footer.js) */}
       <aside className="site-footer" aria-label="Site">
         <div className="site-footer-meta">
           <span>ihelpmaybe</span>

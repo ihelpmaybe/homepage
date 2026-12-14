@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-const FOOTER_JS = "/footer.js?v=8";
+const FOOTER_JS = "/footer.js?v=28";
 
 /** Shared hub footer: tip · Hub · Surveys · Socials · X (+ visits via pixel). */
 export function IhmbFooter() {

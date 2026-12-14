@@ -44,7 +44,7 @@ export const workTiles: HubTile[] = [
   {
     id: "surveys",
     name: "Surveys",
-    desc: "PulseChain network questionnaires — Demand first, then Talent. Donate on the page.",
+    desc: "PulseChain network questionnaires — Demand first, then Talent.",
     href: abs("/surveys/"),
     icon: "/hub-icons/surveys.svg",
     links: [{ kind: "live", label: "Live", href: abs("/surveys/") }],

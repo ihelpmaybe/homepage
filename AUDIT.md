@@ -43,12 +43,7 @@ npm run audit:grep
 
 ## How to verify wallets
 
-1. Open `src/data/wallets.ts` — that array is what the Support UI shows.
-2. Run `npm run build` — address shape checks run at module load; invalid addresses fail the build.
-3. Run `npm run audit:wallets` — prints the same list for offline review.
-4. Compare printed addresses to the live Support section (hard refresh).
-
-Live tip jar is the **shared hub footer** (`footer.js` → `donate.json`, PulseChain only). `wallets.ts` keeps the same address for offline audit. Do not invent a second tip wallet for site chrome.
+Public project tip jar is retired. Shared footer no longer shows a donation address.
 
 ## Entry points (routes)
 

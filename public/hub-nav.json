@@ -2,7 +2,7 @@
   "v": 1,
   "hub": "https://ihelpmaybe.github.io/",
   "allApps": "https://ihelpmaybe.github.io/#work",
-  "generatedAt": "2026-12-12T14:53:52.765Z",
+  "generatedAt": "2026-12-21T15:51:41.410Z",
   "sections": [
     {
       "id": "work",
@@ -33,7 +33,7 @@
             "/surveys/"
           ],
           "name": "Surveys",
-          "desc": "PulseChain network questionnaires — Demand first, then Talent. Donate on the page.",
+          "desc": "PulseChain network questionnaires — Demand first, then Talent.",
           "href": "https://ihelpmaybe.github.io/surveys/",
           "icon": "/hub-icons/surveys.svg",
           "links": [
@@ -572,13 +572,34 @@
           ]
         },
         {
+          "id": "hexstreamers",
+          "visitSlug": "hexstreamers",
+          "paths": [],
+          "name": "HEX Streamers",
+          "desc": "Live HEX and PulseChain streams, upcoming shows, and replays",
+          "href": "https://hexstreamers.com",
+          "icon": "/hub-icons/hexstreamers.svg",
+          "links": [
+            {
+              "kind": "live",
+              "label": "Live",
+              "href": "https://hexstreamers.com"
+            },
+            {
+              "kind": "github",
+              "label": "GitHub",
+              "href": "https://github.com/ihelpmaybe/HexStreamers"
+            }
+          ]
+        },
+        {
           "id": "hex-tv-guide",
           "visitSlug": "guide",
           "paths": [
             "/hex-tv-guide/"
           ],
           "name": "HEX TV Guide",
-          "desc": "Community livestream board — starts empty, add the channels you want",
+          "desc": "Older empty-channel livestream board. Separate from HEX Streamers.",
           "href": "https://ihelpmaybe.github.io/hex-tv-guide/",
           "icon": "/hub-icons/hex-tv-guide.svg",
           "links": [

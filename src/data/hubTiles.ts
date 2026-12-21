@@ -331,13 +331,24 @@ export const cloneTiles: HubTile[] = [
     ],
   },
   {
+    id: "hexstreamers",
+    name: "HEX Streamers",
+    desc: "Live HEX and PulseChain streams, upcoming shows, and replays",
+    href: "https://hexstreamers.com",
+    icon: "/hub-icons/hexstreamers.svg",
+    links: [
+      { kind: "live", label: "Live", href: "https://hexstreamers.com" },
+      { kind: "github", label: "GitHub", href: `${GITHUB}/HexStreamers` },
+    ],
+  },
+  {
     id: "hex-tv-guide",
     name: "HEX TV Guide",
-    desc: "Community livestream board — starts empty, add the channels you want",
+    desc: "Older empty-channel livestream board. Separate from HEX Streamers.",
     href: abs("/hex-tv-guide/"),
     icon: "/hub-icons/hex-tv-guide.svg",
     credit: {
-      label: "Inspired by HEXstreamers (gone)",
+      label: "Original 2021 HEXstreamers codebase",
       href: "https://github.com/togosh/hexstreamers",
     },
     links: [

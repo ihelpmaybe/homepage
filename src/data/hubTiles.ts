@@ -338,7 +338,6 @@ export const cloneTiles: HubTile[] = [
     icon: "/hub-icons/hexstreamers.svg",
     links: [
       { kind: "live", label: "Live", href: "https://hexstreamers.com" },
-      { kind: "github", label: "GitHub", href: `${GITHUB}/HexStreamers` },
     ],
   },
   {
@@ -414,7 +413,6 @@ export const otherTiles: HubTile[] = [
     icon: "/hub-icons/kit-pulse-alerts.svg",
     links: [
       { kind: "live", label: "Live", href: abs("/pulse-alerts/") },
-      { kind: "github", label: "GitHub", href: `${GITHUB}/pulse-alerts` },
     ],
   },
 ];

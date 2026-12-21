@@ -2,7 +2,7 @@
   "v": 1,
   "hub": "https://ihelpmaybe.github.io/",
   "allApps": "https://ihelpmaybe.github.io/#work",
-  "generatedAt": "2026-12-21T15:51:41.410Z",
+  "generatedAt": "2026-12-21T17:47:09.720Z",
   "sections": [
     {
       "id": "work",
@@ -584,11 +584,6 @@
               "kind": "live",
               "label": "Live",
               "href": "https://hexstreamers.com"
-            },
-            {
-              "kind": "github",
-              "label": "GitHub",
-              "href": "https://github.com/ihelpmaybe/HexStreamers"
             }
           ]
         },
@@ -705,11 +700,6 @@
               "kind": "live",
               "label": "Live",
               "href": "https://ihelpmaybe.github.io/pulse-alerts/"
-            },
-            {
-              "kind": "github",
-              "label": "GitHub",
-              "href": "https://github.com/ihelpmaybe/pulse-alerts"
             }
           ]
         }
